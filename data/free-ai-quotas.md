@@ -1,12 +1,12 @@
 # Verified Official Free AI Quotas & Community Free Relays
 # 官方免费 AI 额度与社区公益站实核清单
 
-> **Updated / 更新时间**: `2026-12-21 08:56 (UTC+8)`  
-> **Active Official Free Offers / 在架有效官方免费额度**: `118` items (`60` with free API access) + `26` paid-member extra perks  
-> **Active Community Free Relays / 活跃社区公益站**: `97` sites  
+> **Updated / 更新时间**: `2026-12-22 21:03 (UTC+8)`  
+> **Active Official Free Offers / 在架有效官方免费额度**: `122` items (`59` with free API access) + `25` paid-member extra perks  
+> **Active Community Free Relays / 活跃社区公益站**: `100` sites (all listed below)  
 > **Live Tracker with Screenshot Guides / 带官网截图指引的实时页面**: <https://mozhenzhen.com/wool>
 
-> **Verification Policy / 核实说明**: Every official entry links directly to the vendor's primary announcement or console page. Expired promotions are automatically filtered out on sync.
+> **Verification Policy / 核实说明**: Every official entry links directly to the vendor's primary announcement or console page. Expired promotions are automatically filtered out on daily sync.
 
 ## 1. Daily Refreshing Free Quotas / 每日刷新免费额度 (37)
 
@@ -58,6 +58,7 @@
 | **TRAE** | ≈¥25 | Web/App | 国内版免费账号每月登录领 500 积分，当月用完，按官方积分增购价折算 (Models: Seed-2.1-Turbo, DeepSeek-V4.1-Flash, DeepSeek-V4-Pro) | [Official](https://www.trae.cn/) | [Guide](https://mozhenzhen.com/wool/trae-free) · [.md](https://mozhenzhen.com/wool/trae-free.md) |
 | **LiveKit** | ≈¥16.67 | Yes / API | 免费档每月送 2.50 美元推理额度，可调用托管的文字和语音模型 (Models: Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Live) | [Official](https://cloud.livekit.io/) | [Guide](https://mozhenzhen.com/wool/livekit-inference-monthly) · [.md](https://mozhenzhen.com/wool/livekit-inference-monthly.md) |
 | **Kiro** | ≈¥13.33 | Web/App | 免费档每月送 50 积分，可用 Claude Sonnet 4.5/Haiku 4.5 及 DeepSeek 3.2 等开源模型 (Models: Claude Sonnet 4.5, Claude Sonnet 4.0, Claude Haiku 4.5, DeepSeek 3.2) | [Official](https://kiro.dev/) | [Guide](https://mozhenzhen.com/wool/kiro-free) · [.md](https://mozhenzhen.com/wool/kiro-free.md) |
+| **Google Antigravity** | 每周配额 | Web/App | 个人免费账号无需订阅和绑卡，每周刷新智能体配额，无限 Tab 补全，含桌面、网页、手机、CLI 及 IDE 扩展 (Models: Gemini Helium, Gemini Hydrogen) | [Official](https://antigravity.google/pricing) | [Guide](https://mozhenzhen.com/wool/google-antigravity-free) · [.md](https://mozhenzhen.com/wool/google-antigravity-free.md) |
 | **Cohere** | 1000次/月 | Yes / API | 注册自动得免绑卡 Trial API Key，每月 1000 次免费调用，限非商业用途 (Models: Command A, Command A+, Command A Reasoning, Command R+) | [Official](https://cohere.com/pricing) | [Guide](https://mozhenzhen.com/wool/cohere-trial-api-monthly) · [.md](https://mozhenzhen.com/wool/cohere-trial-api-monthly.md) |
 | **GitHub Copilot Free** | 2000次代码补全 | Web/App | 每月免费补全代码 2000 次，另有 Copilot 聊天用量，由系统自动选模型 | [Official](https://github.com/copilot) | [Guide](https://mozhenzhen.com/wool/github-copilot-free-monthly) · [.md](https://mozhenzhen.com/wool/github-copilot-free-monthly.md) |
 | **EdgeOne Makers** | 50 万词元 | Yes / API | 免费档每月共享 50 万词元，可试用 DeepSeek、MiniMax、混元内置模型 (Models: DeepSeek V4 Flash, 混元内置模型, MiniMax 内置模型) | [Official](https://pages.edgeone.ai/zh/use-cases/free-llm-api) | [Guide](https://mozhenzhen.com/wool/edgeone-makers-monthly) · [.md](https://mozhenzhen.com/wool/edgeone-makers-monthly.md) |
@@ -73,7 +74,6 @@
 | **Netlify** | 300积分 | Yes / API | 免费套餐每月含 300 积分，模型调用、带宽和部署共用，用完后项目会暂停 (Models: GPT 系列, Claude 系列, Gemini 系列) | [Official](https://app.netlify.com/signup) | [Guide](https://mozhenzhen.com/wool/netlify-free-monthly-300-credits) · [.md](https://mozhenzhen.com/wool/netlify-free-monthly-300-credits.md) |
 | **电信星辰智能体** | 3000积分 | Web/App | 每月登录再送 3000 积分，发放当月有效 | [Official](https://agent.teleai.com.cn/meter/teleagent/user/portal/invite-download) | [Guide](https://mozhenzhen.com/wool/teleagent-monthly) · [.md](https://mozhenzhen.com/wool/teleagent-monthly.md) |
 | **Google GEAR** | 35学习积分 | Web/App | 加入开发者计划和 GEAR，每月送 35 点学习积分，可以做 AI 实操课程 | [Official](https://developers.google.com/program/gear) | [Guide](https://mozhenzhen.com/wool/google-gear-monthly) · [.md](https://mozhenzhen.com/wool/google-gear-monthly.md) |
-| **书生·端砚** | 免费额度 | Yes / API | 测试期每月送科研模型调用额度，具体墨点数在账户里看 | [Official](https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=1) | [Guide](https://mozhenzhen.com/wool/intern-inkstone-monthly) · [.md](https://mozhenzhen.com/wool/intern-inkstone-monthly.md) |
 | **JigsawStack** | ≈¥7 | Yes / API | 每月送 100 万 tokens，可用全套结构化小模型 API，按官方超额价折算 (Models: vOCR, Embedding v2, AI Web Scraper, Web Search) | [Official](https://jigsawstack.com/pricing) | [Guide](https://mozhenzhen.com/wool/jigsawstack-monthly) · [.md](https://mozhenzhen.com/wool/jigsawstack-monthly.md) |
 | **Kiro 学生计划** | ≈¥266.64 | Web/App | 指定高校学生完成认证后，每月送 1000 积分，连送一年，按官方加购价折算 (Models: Claude 系列) | [Official](https://kiro.dev/students/) | [Guide](https://mozhenzhen.com/wool/kiro-students-monthly) · [.md](https://mozhenzhen.com/wool/kiro-students-monthly.md) |
 | **WorkBuddy 教育公益版** | ≈¥100 | Web/App | 中小学在职教师认证后，每月送 2000 积分，连送 12 个月，按官方企业版加量包估算 (Models: Hy4, Hy4 Flash, GLM-5.4, GLM-5.3) | [Official](https://www.workbuddy.cn/education/) | [Guide](https://mozhenzhen.com/wool/workbuddy-teacher-monthly) · [.md](https://mozhenzhen.com/wool/workbuddy-teacher-monthly.md) |
@@ -82,7 +82,7 @@
 | **GitHub Copilot 学生版** | 不限次数代码补全 | Web/App | 学生认证通过后可免费用不限次代码补全，每月另有对话和智能体用量，由系统自动选模型 | [Official](https://github.com/settings/education/benefits) | [Guide](https://mozhenzhen.com/wool/github-copilot-student-monthly) · [.md](https://mozhenzhen.com/wool/github-copilot-student-monthly.md) |
 | **樱花云 AI Engine** | 3000次 | Yes / API | 每月免费调用文本生成接口 3000 次，各免费模型共用，次月自动刷新 (Models: gpt-oss-120b, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017) | [Official](https://ai.sakura.ad.jp/sakura-ai/ai-engine/) | [Guide](https://mozhenzhen.com/wool/sakura-ai-monthly) · [.md](https://mozhenzhen.com/wool/sakura-ai-monthly.md) |
 
-## 3. New-User & One-Time Trial Credits / 新用户与一次性体验额度 (42)
+## 3. New-User & One-Time Trial Credits / 新用户与一次性体验额度 (44)
 
 | Vendor / 厂商 | Free Quota / 免费额度 | API? | Key Models & Conditions / 说明与条件 | Official Link / 官方入口 | Step-by-Step Guide / 领取指引 |
 | --- | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@
 | **Today AI** | 3亿Token | Web/App | 国内站新用户注册领 3 亿 Token 和 3 个月 Pro 权益 | [Official](https://todayai.cn/login) | [Guide](https://mozhenzhen.com/wool/today-ai-cn-new-account) · [.md](https://mozhenzhen.com/wool/today-ai-cn-new-account.md) |
 | **火山方舟** | 推理试用额度 | Yes / API | 注册即获在线推理试用额度，各模型分别计算，进入开通管理看可用额度 (Models: 豆包系列) | [Official](https://console.volcengine.com/ark/region:ark+cn-beijing/openManagement) | [Guide](https://mozhenzhen.com/wool/volcengine-ark-inference-new) · [.md](https://mozhenzhen.com/wool/volcengine-ark-inference-new.md) |
 | **豆包工作** | 30天 | Web/App | 下载并登录桌面端可领 30 天订阅权益，已付费会员顺延，具体档位在账户内查看 (Models: 豆包) | [Official](https://www.doubao.com/download/desktop) | [Guide](https://mozhenzhen.com/wool/doubao-work-desktop-trial) · [.md](https://mozhenzhen.com/wool/doubao-work-desktop-trial.md) |
-| **Qoder 国内版** | ≈¥12 | Web/App | 新账号有 14 天 Pro 体验和 300 积分，按官方个人资源包折算 (Models: Qwen3.8-Max, Qwen3.8-Flash, Qwen-Coder-Qoder, Qwen3-Coder) | [Official](https://qoder.cn/) | [Guide](https://mozhenzhen.com/wool/qoder-cn-new) · [.md](https://mozhenzhen.com/wool/qoder-cn-new.md) |
+| **Qoder 国内版** | ≈¥12 | Web/App | 新账号有 14 天 Pro 体验和 300 积分，按官方个人资源包折算 (Models: Qwen4-Max, Qwen3.8-Max, Qwen3.8-Flash, DeepSeek-V4-Pro) | [Official](https://qoder.cn/) | [Guide](https://mozhenzhen.com/wool/qoder-cn-new) · [.md](https://mozhenzhen.com/wool/qoder-cn-new.md) |
 | **智谱 ZCode** | 800 万词元/天 | Web/App | 新用户登录 ZCode 领 5 天体验套餐，每天送 GLM-5.4 300 万、GLM-5.3-Flash 500 万词元，期满失效 (Models: GLM-5.4, GLM-5.3-Flash) | [Official](https://zcode.z.ai/cn/) | [Guide](https://mozhenzhen.com/wool/zcode-new) · [.md](https://mozhenzhen.com/wool/zcode-new.md) |
 | **秒悟** | 5000积分 | Web/App | 新账号首月送 5000 积分，可用来生成应用和图片 (Models: Qwen4-Max, Qwen3.8-Flash, Qwen3.8-Max, DeepSeek-V4.1-Flash) | [Official](https://www.meoo.com/) | [Guide](https://mozhenzhen.com/wool/meoo-new) · [.md](https://mozhenzhen.com/wool/meoo-new.md) |
 | **QuWork** | ≈¥10 | Web/App | 新用户下载客户端并注册即得 1000 积分，可用于对话、生图与视频生成 (Models: GLM-5.4, GLM-5.3, Kimi K3, Kimi K2.7 Code) | [Official](https://quwork.cn/) | [Guide](https://mozhenzhen.com/wool/quwork-new) · [.md](https://mozhenzhen.com/wool/quwork-new.md) |
@@ -113,6 +113,8 @@
 | **Simular Box** | ≈¥33.33 | Web/App | 新账号送 5000 积分（5 美元），约可用 25 小时云桌面，90 天有效 | [Official](https://box.simular.ai/sign-in) | [Guide](https://mozhenzhen.com/wool/simular-box-new) · [.md](https://mozhenzhen.com/wool/simular-box-new.md) |
 | **阿里云万小智** | ≈¥20 | Web/App | 新客免费获赠 2000 灵感值用于体验 AI 建站与创作，网站正式发布需购版本 (Models: Kimi-K2.5, GLM-5, MiniMax-M2.5, Qwen3.6-Plus) | [Official](https://www.aliyun.com/benefit) | [Guide](https://mozhenzhen.com/wool/aliyun-wanxiaozhi-new) · [.md](https://mozhenzhen.com/wool/aliyun-wanxiaozhi-new.md) |
 | **商汤小浣熊** | ≈¥19.8 | Web/App | 新账号注册后自动送 3000 积分，按官方小积分包折算 | [Official](https://www.xiaohuanxiong.com/) | [Guide](https://mozhenzhen.com/wool/sense-raccoon-new) · [.md](https://mozhenzhen.com/wool/sense-raccoon-new.md) |
+| **美团妙手** | 1000Credits | Web/App | 新用户首次登录妙手 AI 工作台即得 1000 Credits 见面礼 (Models: LongCat 系列) | [Official](https://catpaw.meituan.com/) | [Guide](https://mozhenzhen.com/wool/meituan-miaoshou-new) · [.md](https://mozhenzhen.com/wool/meituan-miaoshou-new.md) |
+| **Dify Cloud** | 200积分 | Web/App | Sandbox 免费版送一次性 200 AI 积分，免配 API Key 试用四家基础模型 (Models: OpenAI 基础模型, Claude 基础模型, Gemini 基础模型, Grok 基础模型) | [Official](https://dify.ai/) | [Guide](https://mozhenzhen.com/wool/dify-cloud-sandbox) · [.md](https://mozhenzhen.com/wool/dify-cloud-sandbox.md) |
 | **PixVerse** | 60积分 | Web/App | 新用户注册免费账号送 60 初始积分，免费基础版最高输出 540p 并带水印 | [Official](https://pixverse.ai/zh) | [Guide](https://mozhenzhen.com/wool/pixverse-new) · [.md](https://mozhenzhen.com/wool/pixverse-new.md) |
 | **千问办公** | 300积分 | Web/App | 新用户首次注册送 300 通用积分，有效期 3 个月，可用于办公任务与对话 (Models: Qwen3.8-Max) | [Official](https://qwenwork.cn/) | [Guide](https://mozhenzhen.com/wool/qwenwork-new) · [.md](https://mozhenzhen.com/wool/qwenwork-new.md) |
 | **Bandicam AI Studio** | 20-100积分 | Web/App | 新账号验证邮箱后首次打开自动送 20 至 100 积分（按注册地区区分，港台日韩欧美等 100 积分），30 天有效 | [Official](https://www.bandicam.com/ai-studio/) | [Guide](https://mozhenzhen.com/wool/bandicam-ai-studio-new) · [.md](https://mozhenzhen.com/wool/bandicam-ai-studio-new.md) |
@@ -129,11 +131,10 @@
 | **Cerebras** | ≈¥33.33 | Yes / API | 新账号绑卡领 5 美元体验额度，30 天内用完，到期用量暂停 (Models: GPT-OSS 120B, Qwen3.8 27B) | [Official](https://cloud.cerebras.ai/) | [Guide](https://mozhenzhen.com/wool/cerebras-new) · [.md](https://mozhenzhen.com/wool/cerebras-new.md) |
 | **OpenAI** | 6 个月Pro+API | Yes / API | 开源维护者可申请 6 个月含 Codex 的 ChatGPT Pro、API 额度及按需开通 Codex Security (Models: GPT 系列) | [Official](https://developers.openai.com/community/codex-for-oss) | [Guide](https://mozhenzhen.com/wool/openai-codex-oss) · [.md](https://mozhenzhen.com/wool/openai-codex-oss.md) |
 
-## 4. Active Limited-Time Official Campaigns / 当前有效限时官方活动 (12)
+## 4. Active Limited-Time Official Campaigns / 当前有效限时官方活动 (14)
 
 | Vendor / 厂商 | Free Quota / 免费额度 | API? | Ends / 截止 | Key Models & Conditions / 说明与条件 | Official Link / 官方入口 | Step-by-Step Guide / 领取指引 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Arena** | 1款旗舰模型 | Web/App | 2026-12-22 | Direct Mode 限时 72 小时免订阅免费直测 GPT-6.3 Astra (Medium)，对话会被收集用于研究 (Models: GPT-6.3 Astra (Medium)) | [Official](https://arena.ai/text/direct) | [Guide](https://mozhenzhen.com/wool/arena-gpt-63-astra-direct) · [.md](https://mozhenzhen.com/wool/arena-gpt-63-astra-direct.md) |
 | **WorkBuddy 国际版** | 限时免费模型 | Web/App | 2027-01-01 | 国际版客户端可选用 DeepSeek-V4.1-Flash-1214，12 月底前免费使用 (Models: DeepSeek-V4.1-Flash-1214) | [Official](https://www.workbuddy.ai/) | [Guide](https://mozhenzhen.com/wool/workbuddy-intl-deepseek-v41-flash-202612) · [.md](https://mozhenzhen.com/wool/workbuddy-intl-deepseek-v41-flash-202612.md) |
 | **移动云 MobileClaw** | 最高 1 亿词元 | Web/App | 2027-01-01 | 每天登录领 100 万词元，每月领 1000 万，各笔 30 天有效。实名新用户另送 2500 万 (Models: DeepSeek V4.1 Flash, GLM-5.3-Flash) | [Official](https://ecloud.10086.cn/mobilecloud/act/2026-double11) | [Guide](https://mozhenzhen.com/wool/mobileclaw-double11-2026) · [.md](https://mozhenzhen.com/wool/mobileclaw-double11-2026.md) |
 | **华为云码道** | 50积分/天 | Web/App | 2026-12-31 | 积分制个人体验版每天签到领 50 积分，畅享/尊享版更高，当天用完，活动到 12 月 31 日 | [Official](https://codearts.huaweicloud.com) | [Guide](https://mozhenzhen.com/wool/huawei-codearts-checkin-2026) · [.md](https://mozhenzhen.com/wool/huawei-codearts-checkin-2026.md) |
@@ -142,11 +143,14 @@
 | **Google Vids** | 25个视频 | Web/App | 2027-02-01 | 登录个人 Google 账号即可免费生成最多 25 个 AI 视频（原每月 4 个），活动至 2027 年 1 月 31 日 (Models: Omni 2.1 Flash, Lyria 3.5) | [Official](https://workspace.google.com/products/vids/) | [Guide](https://mozhenzhen.com/wool/google-vids-free-202701) · [.md](https://mozhenzhen.com/wool/google-vids-free-202701.md) |
 | **LangSmith** | 1款评估模型限免 | Yes / API | 2027-01-01 | 智能体轨迹评估模型 raven-1 在 LangSmith 在线评估器中限免至 12 月 31 日 (Models: raven-1) | [Official](https://smith.langchain.com/) | [Guide](https://mozhenzhen.com/wool/langsmith-raven-1-202612) · [.md](https://mozhenzhen.com/wool/langsmith-raven-1-202612.md) |
 | **移动云 MoMA** | 2500 万词元 | Yes / API | 2027-01-01 | 未领过本次额度的新老用户可领 2500 万词元，30 天有效，限部分自营模型且限流每分钟 3000 词元 | [Official](https://ecloud.10086.cn/portal/product/MaaS) | [Guide](https://mozhenzhen.com/wool/ecloud-moma-25m-tokens-2026) · [.md](https://mozhenzhen.com/wool/ecloud-moma-25m-tokens-2026.md) |
+| **百度搭子** | ≈¥1 | Web/App | 2027-01-01 | 充能计划每日签到最高领 500 积分：桌面端先签一次领 500，网页/手机签领 200 后当日桌面端再领 300；按增量包 10 元/5000 积分折算 | [Official](https://dumate.baidu.com/app) | [Guide](https://mozhenzhen.com/wool/baidu-dumate-daily) · [.md](https://mozhenzhen.com/wool/baidu-dumate-daily.md) |
+| **豆包工作** | ≈¥1000 | Web/App | 2027-02-01 | 认证教师可领 6 个月专属会员（按月发放），含每月 68 元标准额度、百元创作包及优先通道，需电脑端领取 (Models: 豆包系列) | [Official](https://www.doubao.com/education) | [Guide](https://mozhenzhen.com/wool/doubao-teacher-202612) · [.md](https://mozhenzhen.com/wool/doubao-teacher-202612.md) |
+| **千问办公** | ≈¥98 | Web/App | 2027-01-01 | 电商从业者绑定店铺完成认证，免费领 1 个月个人标准版会员（含 2,000 通用积分，原价 98 元/月），已订阅用户顺延 1 个月或增发 2,000 积分 (Models: Qwen 4-Max, Qwen 3.8 Max, DeepSeek V4 Pro, GLM 5.3) | [Official](https://qwenwork.cn/campaign/referral/invite?variant=ecommerce&gifts=ecommerce-only&utm_source=offical_ec) | [Guide](https://mozhenzhen.com/wool/qwenwork-ecommerce-cert-202612) · [.md](https://mozhenzhen.com/wool/qwenwork-ecommerce-cert-202612.md) |
 | **超算互联网** | ≈¥34 | Yes / API | 2026-12-31 | 活动期新用户领 1 亿词元，首期默认 GLM-5.3-Flash，按官方同模型资源包原价折算 (Models: GLM-5.3-Flash) | [Official](https://www.scnet.cn/home/subject/double11/index.html) | [Guide](https://mozhenzhen.com/wool/scnet-double11-new) · [.md](https://mozhenzhen.com/wool/scnet-double11-new.md) |
 | **微信小程序云开发** | 10 亿词元 | Web/App | 2026-12-31 | 成长计划第二期送 10 亿词元和 10 万张生图，12月24日起限小程序及云开发控制台调用，6个月有效 (Models: Hy4, DeepSeek V4.1 Flash) | [Official](https://docs.cloudbase.net/ai/ai-inspire-plan) | [Guide](https://mozhenzhen.com/wool/wechat-cloudbase-2026) · [.md](https://mozhenzhen.com/wool/wechat-cloudbase-2026.md) |
 | **超算互联网模型服务** | ≈¥3.4 | Yes / API | 2027-01-01 | 活动期新注册账号可领 1000 万词元，当前展示 GLM-5.3-Flash，按该模型资源包原价估算 (Models: GLM-5.3-Flash) | [Official](https://www.scnet.cn/home/subject/maas/index.html) | [Guide](https://mozhenzhen.com/wool/scnet-model-new) · [.md](https://mozhenzhen.com/wool/scnet-model-new.md) |
 
-## 5. Paid-Member Extra Perks / 付费会员隐藏加赠福利 (26)
+## 5. Paid-Member Extra Perks / 付费会员隐藏加赠福利 (25)
 
 | Vendor / 厂商 | Extra Perk / 额外福利 | Eligibility / 领取条件 | Details / 详情 |
 | --- | --- | --- | --- |
@@ -156,12 +160,11 @@
 | **Claude API** | ≈¥520.24 | 模型输入和输出照常计费。免费时长用完后，每个运行环境每小时 0.05 美元。 | 每个组织每月有 1,550 小时免费代码执行额度，可跑 Python 或处理文件 |
 | **Google Gemini Team** | ≈¥145 | 需绑定付款方式，1–5 人团队免费试用 30 天；试用期内取消不扣款，到期未取消自动转为 Team Standard 付费订阅（20 美元起/席位/月，支持月付或年付）。 | 1 至 5 人团队免费试用 30 天，含 Gemini 每周配额，Antigravity 用 Starter 档 |
 | **Kiro** | ≈¥133.32 | 首次升级 Pro 需绑卡，当月剩余时间免订阅费，次月起自动续费，每月 20 美元。 | 首次升级 Pro 送 500 积分，一年内可用，当月剩余时间免订阅费，次月开始计费 |
-| **Command Code** | ≈¥72 | 需订阅 Go 套餐，每月 1 美元加手续费，按月自动续费，可随时取消；套餐可能含广告，仅客户端可用，API 需另加 Moat 会员。 | Go 套餐每月送 10 美元额度（约 2.6 万次请求），另有 4 款模型暂不扣额度，随订阅账期有效 |
+| **Command Code** | ≈¥72 | 需订阅 Go 套餐，每月 1 美元加手续费，按月自动续费，可随时取消；套餐可能含广告，仅客户端可用，API 需另加 Moat 会员。 | Go 套餐每月送 10 美元额度（约 2.6 万次请求），另有 3 款模型暂不扣额度，随订阅账期有效 |
 | **Qoder 国际版** | ≈¥8.89 | 仅限 Pro 试用期或个人付费订阅用户，免费体验版不可领。 | 11月19日北京时间10点起，仅 Pro 试用或个人付费订阅可领。每天10点起手动领100积分，每笔30天有效，按官方资源包折算 |
 | **Thinking Machines Tinker** | 免费训练与采样 | 预付账户须绑定信用卡并充入非零正余额（防滥用）；指定免费模型 ID 不扣余额，误用标准付费 ID 或超出免费存储上限切付费存储时按官网标准价计费。 | 用 Inkling-2-Mini:peft:65536:free 免费跑 64K LoRA 训练与采样，训完权重可导出本地用 |
 | **TRAE 国内版** | 签到每天多 100 积分 | 已购会员可领 · Lite 连续包月新客首月 ¥39，之后 ¥45/月。 | 免费用户每天 50，会员每天 150。点头像里的「签到」，每笔积分可用 31 天。 |
 | **智谱 AutoClaw** | 5000～26000积分 | 需订阅 GLM Coding Plan（连续包月 Lite ¥94.4/Pro ¥430.4/Max ¥862.4，或团队版）；须在扣费前至少 3 天取消续费，不支持退款。 | 订阅 Coding Plan 后每月登录领 5,000 至 26,000 积分，体验 GLM 5.4 享 150% 额度 |
-| **Qoder 国际版** | 1份每日专属额度 | 仅限 Qoder 国际版个人付费订阅用户（Pro 20 美元/月、Pro+ 60 美元/月、Ultra 200 美元/月，按月自动续费），Lite、免费版及团队/企业版不参与。 | 个人付费用户每日零点重置「极致」档位免费额度，额度内 0 倍率不扣积分，超额 4 折 |
 | **ChatGPT Business** | 1 次重置 + 免费 Fast | 限现有或新开 ChatGPT Business（原 Team）付费团队工作空间，无需额外付费；个人 Plus 与 Pro 订阅不含在内。 | 所有 ChatGPT Business 团队获赠 1 次手动存档重置，并在 12 月 31 日前免额外费用使用 Fast 模式。 |
 | **Claude Duet** | 每周送 500 美元额度 | 限 11 月 23 日前已有 Claude Duet 与美区 Pro、Max、Ultra 或 Team 计划并获选的账号，免领取分批发放。 | 累计上限 3500 美元，每周重置不滚存，在设置用量页查看；Max/Ultra 与 Team Premium 分批含 Fable，不含 Code/Cowork。 |
 | **讯飞 AStudio** | 登录每天多 100 或 300 积分 | 已购会员可领 · 标准版连续包月 ¥16.8/月，高级版 ¥56.8/月。 | 体验版、标准版、高级版每天登录依次得 100、200、400 积分，每笔可用 31 天。 |
@@ -177,21 +180,23 @@
 | **Google AI Pro / Ultra** | 每月送 10–100 美元云额度 | 需 Pro 或 Ultra。美区 Pro 19.99 美元/月起。用赠额调 Gemini API 时，预付费账户需先充值并保持余额。 | 同一 Google 账号在 AI Studio 领。Pro 送 10 美元，Ultra 5 倍、20 倍档分别送 40、100 美元。 |
 | **Suno** | 送少量音乐视频生成积分 | Pro 或 Premier 会员限时加赠，无需另买积分包。官方暂未公布截止日。 | 打开 Visuals 选择自己的歌曲就能试做。视频积分和做歌的积分分开算。 |
 
-## 6. Community Free Relays (Personal Testing Only) / 社区公益站精选（仅限个人测试）
+## 6. Community Free Relays (Personal Testing Only · All 100 Active Sites) / 社区公益站全量清单（仅限个人测试）
 
-> **Privacy Notice / 隐私提醒**: Community free relays are operated by independent contributors; some may log prompts or route through shared quotas. **Never send proprietary code, customer data, or production traffic through community relays.** Full daily-checked list of all 97 active sites: <https://mozhenzhen.com/free-relays>.
+> **Privacy Notice / 隐私提醒**: Community free relays are operated by independent contributors; some may log prompts or route through shared quotas. **Never send proprietary code, customer data, or production traffic through community relays.** Daily-checked interactive status: <https://mozhenzhen.com/free-relays>.
 
 | Site / 站点 | Type / 类型 | Access / 门槛 | Summary / 说明 | Live Status / 实时页 |
 | --- | --- | --- | --- | --- |
-| **l0veyou** | image | — | 网页生图永久免费，已从 2.5 升级到 gpt-image2.6，视频生成开始收 ldc | [Check](https://mozhenzhen.com/free-relays/19) |
-| **keyruo公益站** | text | 在站内点「使用 Linux.do 登录」，一键注册并直接到账 100 额度 / 也可以用邮箱注册，但要先在个人资料里绑定 Linux.do 账号才能调用接口 / 加入 TG 交流群可以领一次兑换码 | 用 Linux.do 一键登录注册送 100 额度，OpenAI 兼容接口，目前有两个 GPT 模型 | [Check](https://mozhenzhen.com/free-relays/143) |
-| **NBAPI** | text | 用 Linux.do 账号登录，接入 LINUX DO Connect / 青春版账号要 2 级以上 | 注册送 10 美元、已加签到，只有 deepseek-flash，服务器迁到香港后恢复 | [Check](https://mozhenzhen.com/free-relays/94) |
-| **Mengma公益生图站** | image | 用 Linux.do 账号登录（已接入 LINUX DO Connect） | 站长重开的 ChatGPT 生图站，每天签到给随机余额，现在没设次数和并发限制 | [Check](https://mozhenzhen.com/free-relays/161) |
-| **霸气公益** | text | 用 Linux.do 账号登录（LINUX DO Connect） | 运行超一年的纯国模公益站，已上 deepseek-v4-flash-0731，免费通道可以一直用 | [Check](https://mozhenzhen.com/free-relays/39) |
-| **大肥鱼** | text | 用 LINUX DO 账号登录（已接入 LINUX DO Connect） / 注册需要邮箱验证码 | 完全免费，注册送 20 额度，每天签到再领 20 额度，已接入 LINUX DO 登录 | [Check](https://mozhenzhen.com/free-relays/87) |
-| **neo.fpt.ai** | text | 注册不用绑信用卡 | 免绑卡注册送 1 美元额度，Playground 对话不限次数，每分钟最多 2 次请求 | [Check](https://mozhenzhen.com/free-relays/109) |
+| **image2.6在线生图** | image | 用 Linux.do 账号通过 OAuth2 登录 / 也可以直接用邮箱注册 | 免费的在线生图站，用 Linux.do 账号或邮箱注册，每天 50 次额度，目前只有 grok 模型 | [Check](https://mozhenzhen.com/free-relays/156) |
 | **ZZ公益站** | text | 用 Linux.do 账号一键登录注册，不用填邮箱、不用等验证码 / 用邮箱注册的话，要先在个人资料里绑定 Linux.do 账号才能调用接口 | Linux.do 一键注册送 5 额度，可用两个 GPT-6.2 模型，额度按 Token 扣。 | [Check](https://mozhenzhen.com/free-relays/114) |
-| **image2.6在线生图** | image | 用 Linux.do 账号通过 OAuth2 登录 | 用 Linux.do 账号登录的免费在线生图站，每天 50 次额度，目前只有 grok 模型，已重新开放注册 | [Check](https://mozhenzhen.com/free-relays/156) |
+| **大肥鱼** | text | 用 LINUX DO 账号登录（已接入 LINUX DO Connect） / 注册需要邮箱验证码 | 完全免费，注册送 20 额度，每天签到再领 20 额度，已接入 LINUX DO 登录 | [Check](https://mozhenzhen.com/free-relays/87) |
+| **keyruo公益站** | text | 在站内点「使用 Linux.do 登录」，一键注册并直接到账 100 额度 / 也可以用邮箱注册，但要先在个人资料里绑定 Linux.do 账号才能调用接口 / 加入 TG 交流群可以领一次兑换码 | 用 Linux.do 一键登录注册送 100 额度，OpenAI 兼容接口，目前有两个 GPT 模型 | [Check](https://mozhenzhen.com/free-relays/143) |
+| **l0veyou** | both | 用 Linux.do 账号登录（已接入 LINUX DO Connect） / 进站后点右上角 API，创建一个 key 就能调用 | 网页生图永久免费不限次数，还送免费的大模型 API 额度 | [Check](https://mozhenzhen.com/free-relays/19) |
+| **NBAPI** | text | 用 Linux.do 账号登录，接入 LINUX DO Connect / 青春版账号要 2 级以上 | 注册送 10 美元、已加签到，只有 deepseek-flash，服务器迁到香港后恢复 | [Check](https://mozhenzhen.com/free-relays/94) |
+| **Hey Momo** | text | 首页填 beta 候补申请，基本很快就通过 / 用网页邮箱验证码登录，不用绑卡 | 填候补就能用，每周送 5000 万 Token，输出疑似 Opus5.5 | [Check](https://mozhenzhen.com/free-relays/171) |
+| **Mengma公益生图站** | image | 用 Linux.do 账号登录（已接入 LINUX DO Connect） | 站长一度说要暂停两天，结果很快又重开，签到给随机余额，没设次数和并发限制 | [Check](https://mozhenzhen.com/free-relays/161) |
+| **OpenCode** | text | 免绑卡、免登录 | 免绑卡免登录，客户端里能用内置免费模型，部分模型会留日志 | [Check](https://mozhenzhen.com/free-relays/170) |
+| **霸气公益** | text | 用 Linux.do 账号登录（LINUX DO Connect） | 运行超一年的纯国模公益站，已上 deepseek-v4-flash-0731，免费通道可以一直用 | [Check](https://mozhenzhen.com/free-relays/39) |
+| **neo.fpt.ai** | text | 注册不用绑信用卡 | 免绑卡注册送 1 美元额度，Playground 对话不限次数，每分钟最多 2 次请求 | [Check](https://mozhenzhen.com/free-relays/109) |
 | **哔哩公益站** | text | 要通过 LINUX DO Connect，用 LINUX DO 账号登录 | 站长自购 DeepSeek 官方 key 的公益站，每天发额度，已上新 1214 版本 | [Check](https://mozhenzhen.com/free-relays/80) |
 | **贾维斯** | text | 注册后就能用 | 免费送 300 额度，每天还有小额额度，主打 DeepSeek 类模型 | [Check](https://mozhenzhen.com/free-relays/155) |
 | **PhanthyCode** | text | 需要 +86 手机号注册，可以用接码 | 每月 3000 积分，每天签到领 300 积分，可免费用多款国产模型 | [Check](https://mozhenzhen.com/free-relays/152) |
@@ -208,6 +213,79 @@
 | **yfyidc** | text | 要用手机号注册 / 要用支付宝扫脸完成实名认证 | 用手机号注册并完成支付宝实名后，DeepSeek v4.1 Flash 可以不限量免费用 | [Check](https://mozhenzhen.com/free-relays/133) |
 | **星驰API公益站** | text | 开放注册（含人机验证） | 星驰社区公益 AI 网关，未开通在线付费入口 | [Check](https://mozhenzhen.com/free-relays/115) |
 | **「林夕」公益站** | text | 直接开放注册 | 社区自建公益 AI 网关，无在线支付 | [Check](https://mozhenzhen.com/free-relays/116) |
+| **幻想乡公益站** | text | 直接开放注册 | 社区免费公益中转站，按用途区分调用分组 | [Check](https://mozhenzhen.com/free-relays/118) |
+| **Logfare 免费推理** | text | 直接开放注册，无需绑定银行卡 | 免费 OpenAI 兼容推理接口，注册即领密钥 | [Check](https://mozhenzhen.com/free-relays/119) |
+| **39AI 免费中转** | text | 邮箱验证注册 | 站方公告全场模型 0 倍率免费畅用的公益中转站 | [Check](https://mozhenzhen.com/free-relays/120) |
+| **Completions 免费站** | text | 直接开放注册，无需绑定银行卡 | 无需绑卡的免费 AI 推理接口，注册即领密钥 | [Check](https://mozhenzhen.com/free-relays/121) |
+| **CatRouter 公益站** | text | 邮箱验证注册 | 社区公益聚合站，站内可领每日刷新免费额度 | [Check](https://mozhenzhen.com/free-relays/122) |
+| **EEE 公益小站** | text | 邮箱验证注册 | 基于 New API 的免费社区公益接口小站 | [Check](https://mozhenzhen.com/free-relays/123) |
+| **AI Tools 免费站** | text | 免注册直接领取密钥 | 免注册直接领密钥的免费多模型接口站 | [Check](https://mozhenzhen.com/free-relays/126) |
+| **星枢 Nexus 公益网关** | text | 开放注册（含人机验证） | 个人学习与研究向免费公益多上游 AI 网关 | [Check](https://mozhenzhen.com/free-relays/127) |
+| **BC 公益站** | text | 邮箱验证注册 | 社区维护的免费模型调用公益网关 | [Check](https://mozhenzhen.com/free-relays/129) |
+| **Vibe 咖啡馆公益站** | text | 邮箱验证注册 | 首页标注免费开放的社区 AI 接口小站 | [Check](https://mozhenzhen.com/free-relays/130) |
+| **流光绘境生图公益站** | image | 无需邀请码，随时可注册 / 支持用 Linux.do 账号登录 | 每天签到可领 10 到 30 额度免费生图，支持 4K 超分。 | [Check](https://mozhenzhen.com/free-relays/110) |
+| **esapi** | text | 邮箱注册验证 | 纯免费站点，无充值接口，注册即可直接调用 | [Check](https://mozhenzhen.com/free-relays/95) |
+| **img.clawhud.com** | image | 无需登录即可使用 | 免费在线生图网站，支持文生图、图生图、局部修改与去背景 | [Check](https://mozhenzhen.com/free-relays/90) |
+| **链趣公益站** | text | 支持 LINUX DO 账号登录或邮箱注册 | 注册送20积分且每日签到领10积分的多模型公益站 | [Check](https://mozhenzhen.com/free-relays/75) |
+| **Orbitix** | image | 用 Linux.do 账号登录 | 接入画廊机制的公益生图站，作品获赞获收藏奖励额度，全站未达标会扣额度。 | [Check](https://mozhenzhen.com/free-relays/29) |
+| **奶酪公益站** | text | 需要邮箱验证注册 | 面向角色扮演与故事创作的文本站，注册送额度且支持每日签到，严禁用于写代码。 | [Check](https://mozhenzhen.com/free-relays/78) |
+| **聚梦 API** | text | 需要邮箱验证注册 | 纯公益没有付费入口，每天签到领取额度即可使用 | [Check](https://mozhenzhen.com/free-relays/77) |
+| **77625路由站** | text | 提交注册申请后需管理员审核 / 禁止使用代理工具与账号多开 | 无充值入口的纯免费中转站，签到领积分，新用户需申请解锁全模型 | [Check](https://mozhenzhen.com/free-relays/76) |
+| **InferX** | text | 使用 Google 账号登录 | 前微软工程师团队产品，提供兼容 OpenAI 的免费 deepseek-v4.1-flash 接口 | [Check](https://mozhenzhen.com/free-relays/71) |
+| **huluapi** | text | — | 自部署 qwen3guard 审计模型，注册送余额可免费测试 | [Check](https://mozhenzhen.com/free-relays/70) |
+| **tokenhub** | text | 关闭了密码注册，防止注册机 / 支持 GitHub 账号授权登录 / 支持 Linux.do 账号登录 | 国模 Flash 免费中转站，支持 GitHub 和 Linux.do 登录，签到领额度。 | [Check](https://mozhenzhen.com/free-relays/67) |
+| **Chat Share** | both | 无需注册，直接使用 | 免注册直接用的网页版反代共享站，支持生图与文件下载 | [Check](https://mozhenzhen.com/free-relays/64) |
+| **Opus轻享站** | text | 要邀请码才能注册 / 帖子每天更新邀请码兑换链接 / 兑换码和余额码也在帖子里发放 | 公益 Chat 站，每日签到送额度，注册要邀请码，主打 Claude Opus 和 GPT | [Check](https://mozhenzhen.com/free-relays/140) |
+| **RelayFor** | text | 通过抽签抢注册名额，每人一次机会，50% 概率成功 / 拿到名额后用帖子里的邀请链接注册 | 抽签发 20 个注册名额，抢到才能注册 | [Check](https://mozhenzhen.com/free-relays/43) |
+| **Searchix** | text | 用 Linux.do 账号登录 / 需要注册码 / 青春版 3 级可参与 | 为 AI Agent 和聊天软件提供免费 Tavily 与 Serper 搜索接口 | [Check](https://mozhenzhen.com/free-relays/41) |
+| **image2.5/2.6生图站** | image | 需要邀请码注册 / 支持 Linux.do 账号登录 / 邀请码在 Linux.do CDK 平台领取，领取门槛为 0 级 / CDK 平台没领到也可以在 LD士多买 | 免费生图站，注册和每日签到送积分，支持 API 调用和 GIF，价格下调 | [Check](https://mozhenzhen.com/free-relays/98) |
+| **smallbanana生图** | image | 要邀请码才能注册，邀请码限量发放 / 社区分达到 60 分才能领邀请码 / 仅支持 QQ 邮箱和 Gmail 邮箱注册 / 注册后可以绑定 Linux.do 账号登录，不能直接用 Linux.do 登录 / 不发邮件验证，邮箱要自己记牢 | 免费生图公益站，每天 50 张额度不用签到，注册要邀请码 | [Check](https://mozhenzhen.com/free-relays/9) |
+| **天机公益站** | text | 要注册邀请码，可一键领取，先到先得 / 没抢到可在 LDC 商店搜「天机 AI」用 80 LDC 换 / Linux DO 账号要 LV1 以上授权登录 / 拿到邀请码后在首页弹窗里验证 / 本次一共开放 200 个注册名额 | Linux DO LV1 授权登录，邀请码注册送 10 额度，每日两次签到领额度，站内约 220 个模型 | [Check](https://mozhenzhen.com/free-relays/159) |
+| **puppy生图公益站** | image | 用 Linux.do 账号登录 / 注册需要邀请码或注册码 / 邀请码在 LINUX DO CDK 平台发放，每次放出很快被抢完 | 需要邀请码注册的生图站，注册送 20 额度，每天签到还能领额度，现已交给他人运营。 | [Check](https://mozhenzhen.com/free-relays/106) |
+| **Emrank** | text | 支持用 Linux.do 账号登录 / 要邀请码，邀请码接口还没做好 | 免费提供文本嵌入和重排序接口，新增 ZDR 标识和 jg 命令行授权，默认只用确认不留存数据的上游 | [Check](https://mozhenzhen.com/free-relays/104) |
+| **青鸟公益站** | text | 仅支持 Linux Do 账号登录和注册（1 级及以上） / 需要注册码激活 | 国产纯文本模型为主，需注册码激活，登录送额度，现已上线钱包签到 | [Check](https://mozhenzhen.com/free-relays/31) |
+| **Chatflows AI 公益站** | text | 要邀请码，帖子每天更新兑换码 / 在 Linux.do 帖子领取邀请码后注册 | 每日签到和抽奖送额度，主打 GPT 6.3，需邀请码注册 | [Check](https://mozhenzhen.com/free-relays/66) |
+| **啾 - Luna公益站** | text | 需要邀请码（CDK）注册 / 直接注册账号，再绑定 Linux.do 账号，不用 Linux.do 登录 | 基于免费号池的公益站，邀请码注册，绑定 Linux.do 送 10 美元额度 | [Check](https://mozhenzhen.com/free-relays/20) |
+| **靴貓公益站** | text | 用 Linux.do 账号登录 / 需要注册码注册 | 程序员日联合几位站长发临时免费渠道，站点仍要注册码 | [Check](https://mozhenzhen.com/free-relays/60) |
+| **南梁 API** | text | 用 Linux.do 账号登录 / 注册需要注册码 | 接入 Linux.do 登录的公益 API 站，偶尔限时开放注册并发放注册码 | [Check](https://mozhenzhen.com/free-relays/59) |
+| **松贝生图** | image | 用 Linux.do 账号登录 / 需要邀请码注册 | 基于 chat2api 的生图站，支持 4K 与 API 调用，每天送积分，需邀请码 | [Check](https://mozhenzhen.com/free-relays/18) |
+| **九州公益** | text | 已接入 LINUX DO Connect 登录 / 注册需要注册码，注册码在 LINUX DO CDK 平台发放 | 基于 Done Hub 搭建的公益站，凭注册码注册，目前只有 DeepSeek 模型。 | [Check](https://mozhenzhen.com/free-relays/53) |
+| **Seedance公益站** | image | 需要持兑换码访问登录 / 未持兑换码访问会被自动永久封禁 IP | 图生视频站，凭兑换码可免费生成 3 条不同时长的短视频 | [Check](https://mozhenzhen.com/free-relays/48) |
+| **咕咕嘎嘎公益站** | both | 用 Linux.do 账号登录 / 注册需要注册码，注册码不定时在 LINUX DO CDK 平台发放 / 注册码在 LD 士多不定时补货，站长说非必要不建议购买 | Linux.do 登录的公益站，签到领额度，文本和生图模型都有，注册码不定时放。 | [Check](https://mozhenzhen.com/free-relays/47) |
+| **三水公益站** | text | 需要邀请码 / 可用邮箱或 Linux.do 账号登录注册 / 建议用 Linux.do 账号注册，邮箱验证码接近每日上限 | 主推 DeepSeek 4.1 Flash，按 Token 计费，签到给额度；12 月起因服务器性能不足进入停滞维护。 | [Check](https://mozhenzhen.com/free-relays/72) |
+| **ArcaneAI** | text | 用 LINUX DO 账号登录并绑定 / LINUX DO 信誉等级要达到 2 级 / 注册需要注册码，在 LD士多 购买 / 也可以先用邮箱注册，注册后再绑定 L 站账号 | 站点已复活，目前提供 Grok，注册要注册码，签到功能还没上线。 | [Check](https://mozhenzhen.com/free-relays/101) |
+| **Skyapi** | text | 要用注册码注册，注册码在 Linux.do 免费领 / 领注册码要 Linux.do 信任等级 2 / 注册要使用 skyxy.ink 后缀的邮箱 / 站点接入 LINUX DO Connect 登录 | 免费站，注册送 50 美元，每天 10 美元的 GPT Plus 号池额度 | [Check](https://mozhenzhen.com/free-relays/132) |
+| **Cortex** | both | 用 Linux.do 账号登录 / 需要邀请码 | 提供生图与对话的 AI 创作工作台，支持 API 调用与 GIF 生成 | [Check](https://mozhenzhen.com/free-relays/100) |
+| **Mazal** | text | 接入 LINUX DO Connect 登录 / 需要邀请码注册，每天 14:00 限量发放，用完就关 | 用批量注册的 GPT-Free 号池搭的免费站，注册送 0.5 余额、倍率 0.001，只能用 luna | [Check](https://mozhenzhen.com/free-relays/28) |
+| **皮皮智绘** | both | 用 Linux.do 账号登录，已接入 LINUX DO Connect / 注册通常要注册码，公开注册码有使用次数上限 / L3 等级用户可免注册码直接注册 / 青春版需 Linux.do 等级大于 2 / 模型站要先在生图站注册后才能登录 | 生图和模型聊天都免费，积分主要靠积分乐园小游戏获取 | [Check](https://mozhenzhen.com/free-relays/14) |
+| **老魔公益站** | text | 仅支持 Linux.do 社区账号登录 | 主打沉浸式翻译免费分组的社区公益站 | [Check](https://mozhenzhen.com/free-relays/124) |
+| **果咪咪公益站** | text | 仅支持 Linux.do 社区登录 | 社区登录公益站，注册赠额加每日签到，无任何收费 | [Check](https://mozhenzhen.com/free-relays/125) |
+| **JackLoong 公益站** | both | 邀请制，需先登录指定社区账号 | 社区邀请制公益站，提供文本与生图模型且永不收费 | [Check](https://mozhenzhen.com/free-relays/128) |
+| **Aurora公益站** | both | 接入 LINUX DO Connect 登录 / 仅限社区 2 级和 3 级用户注册，不支持青春版 / 需要邀请码注册 | 主打官转 Claude、GPT 和 Gemini 模型，每日签到送额度 | [Check](https://mozhenzhen.com/free-relays/102) |
+| **雪花公益** | text | 需要邀请码 / 写测评帖可获取邀请码，没领到可私信站长获取测试密钥 | 主站防护拦截时提供备用调用端点，写测评帖可获取邀请码 | [Check](https://mozhenzhen.com/free-relays/92) |
+| **皮皮智绘** | both | 用 Linux.do 账号登录 / 需先在生图站注册后才能登录模型站 / 使用社区青春版要求 Linux.do 等级大于 2 级 | 兼具生图、视频与文本对话的公益站，通过签到、钓鱼与小游戏获取积分兑换额度。 | [Check](https://mozhenzhen.com/free-relays/82) |
+| **ArityFlow** | both | 邀请注册制 / 需要邮箱验证 | 支持聊天与生图模型，主要通过每日签到和看广告获取额度 | [Check](https://mozhenzhen.com/free-relays/79) |
+| **GPT生图** | both | 通过 Linux DO CDK 领取单 key | CDK 领免费 key，可对话和生图，key 约两天清理一次 | [Check](https://mozhenzhen.com/free-relays/175) |
+| **Kilo Code** | text | 不用绑卡、不用 Key 就能用 | 不用绑卡和 Key，选免费模型就能用，但会留日志 | [Check](https://mozhenzhen.com/free-relays/167) |
+| **nel.de5.net** | image | 用帖子提供的 API 地址和密钥直接调用 | 公开分享的生图 API，标称有 2000 次生图额度 | [Check](https://mozhenzhen.com/free-relays/163) |
+| **Verdict-27B** | text | 打开网页即可体验 / API 用公共体验 Key 接入 / 不用注册账号 | 开源微调的 27B 决策、路由、重排、护栏模型，网页和 API 可免费体验 | [Check](https://mozhenzhen.com/free-relays/160) |
+| **token router** | text | — | token router 的 DeepSeek 和 GLM 免费模型可用，不用买套餐 | [Check](https://mozhenzhen.com/free-relays/112) |
+| **raomaiping** | text | 不需要注册，帖子公开了 API key，可以直接调用 | 公开 API key 可直接用 deepseek-v4.1-1017，走 Mistral 订阅渠道，随时可能停 | [Check](https://mozhenzhen.com/free-relays/154) |
+| **Zelwyn 公益站** | text | — | 站长生日把一批 Claude、GPT、Kimi 模型调成免费 | [Check](https://mozhenzhen.com/free-relays/142) |
+| **OpenMinds** | text | — | 每天手动领 Codex 额度，起步 200 美元、最高 500 美元 | [Check](https://mozhenzhen.com/free-relays/150) |
+| **Huan API** | both | 用 Linux.do 账号登录，需 2 级 | 已从 Veloera 迁移到 New API，接入论坛积分兑换并全员普发 10 美元额度 | [Check](https://mozhenzhen.com/free-relays/32) |
+| **api.288833.xyz** | text | 直接提供公开密钥调用接口 | 提供不限额度的 deepseek-v4.1-flash 接口 | [Check](https://mozhenzhen.com/free-relays/91) |
+| **lOXO公益站** | both | — | 支持 grok 分组，支持生图与生视频，可通过签到获取额度。 | [Check](https://mozhenzhen.com/free-relays/68) |
+| **HyxAPI公益站** | text | — | 不定期发放 DeepSeek 全系模型天卡兑换码 | [Check](https://mozhenzhen.com/free-relays/11) |
+| **MiuYi** | text | 站长自用中转，不开放注册 / 直接用帖子里给的接口地址和密钥 | 站长放出的商汤渠道免费接口，共 5000 万 token，不用注册直接用 | [Check](https://mozhenzhen.com/free-relays/138) |
+| **100milionseek** | text | 用邮箱注册登录 | 邮箱注册每天送 1 亿 token，兼容 OpenAI 接口 | [Check](https://mozhenzhen.com/free-relays/86) |
+| **iMeagicAPI** | text | 用 Linux.do 账号登录 | 接入 Linux.do 登录的公益站，提供 jev、mimo-v2.6-flash 等模型，名额有限，经常关闭注册。 | [Check](https://mozhenzhen.com/free-relays/55) |
+| **一鸣公益站** | text | 已接入 LINUX DO Connect 登录 / 目前已关闭注册，站长表示后续会不定期开放注册码 | 接入 Linux.do 登录并提供免费 DeepSeek 模型，目前处于关闭注册状态。 | [Check](https://mozhenzhen.com/free-relays/52) |
+| **小鸡毛** | both | 已接入 LINUX DO Connect 登录 / 注册需要兑换邀请码 | 基于号池搭建的公益中转站，支持文本与生图，默认限 3 并发 | [Check](https://mozhenzhen.com/free-relays/40) |
+| **TurboRouter** | text | — | 注册送 50 美元、满一天可签到，三个主流模型都实测能用 | [Check](https://mozhenzhen.com/free-relays/168) |
+| **5bearing** | text | 不用注册，密钥随便填一个就能调用 | 公开免费接口，密钥随便填就能用 Qwen4 聊天 | [Check](https://mozhenzhen.com/free-relays/157) |
+| **地鸣站** | image | 要邀请码注册 / 用户名 3 到 20 位字母数字下划线 / 密码至少 6 位 | 邀请码注册，签到领积分，免费生成 GPT 图片 | [Check](https://mozhenzhen.com/free-relays/166) |
+| **鸟站** | text | 公开的接口地址和密钥，直接填进客户端就能用 | 公开接口免费用腾讯混元 4 Flash 和 MiMo V2.5，共 50 万美元额度，限速约每分钟 20 次 | [Check](https://mozhenzhen.com/free-relays/173) |
 
 ---
 
@@ -215,5 +293,5 @@
 
 - Live Official Free Quotas Tracker: <https://mozhenzhen.com/wool>
 - Live Community Free Relays Status: <https://mozhenzhen.com/free-relays>
-- AI Assistant (Skill + 9 Read-Only MCP Tools, no login / no API key): <https://mozhenzhen.com/ai-assistant>
+- AI Assistant (Skill + 22 Read-Only MCP Tools, no login / no API key): <https://mozhenzhen.com/ai-assistant>
 - Universal Agent Skill (`SKILL.md`): <https://mozhenzhen.com/SKILL.md> · GitHub: <https://github.com/mozhenzhen/mozhenzhen-skill>
