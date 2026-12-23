@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 MoZhenZhen (mozhenzhen.com)
+Copyright (c) 2026 Mozhenzhen (mozhenzhen.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Data Attribution Notice:
-- Structured benchmark tables and markdown snapshots in `data/` are compiled from
-  publicly accessible endpoints on https://mozhenzhen.com and licensed under CC-BY-4.0
-  with attribution to MoZhenZhen (https://mozhenzhen.com).
-- Where a subscription plan does not publish an official quota formula and third-party
-  open quota observations are referenced, original attribution to codingplan.fyi (MIT)
-  and realapipricing.com (MIT) is preserved on every applicable row.

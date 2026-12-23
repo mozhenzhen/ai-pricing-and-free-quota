@@ -20,7 +20,7 @@ from collections import defaultdict
 from typing import Any
 
 BASE_URL = "https://mozhenzhen.com"
-UA = "Mozilla/5.0 (compatible; MoZhenZhenOpenDataSync/1.0; +https://mozhenzhen.com)"
+UA = "Mozilla/5.0 (compatible; MozhenzhenOpenDataSync/1.0; +https://mozhenzhen.com)"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 CST = dt.timezone(dt.timedelta(hours=8))
@@ -68,12 +68,12 @@ def fmt_orig_price(currency: str, amount: Any) -> str:
 def src_label(model: dict[str, Any]) -> str:
     src = model.get("src")
     if src == "official":
-        return "Official Formula / 官方规则"
+        return "官方规则 / Official"
     if src == "measured":
-        return "Tested by MoZhenZhen / 实测"
+        return "模真真实测 / Measured"
     site = model.get("site") or "community"
     conf = model.get("conf") or ""
-    return f"Open Data ({site}{f'·{conf}' if conf else ''})"
+    return f"开源社区 ({site}{f'·{conf}' if conf else ''})"
 
 
 def is_expired(iso_str: str | None, now: dt.datetime) -> bool:
@@ -114,11 +114,11 @@ def build_coding_plans_md(plans_data: dict[str, Any], now_str: str) -> str:
 
         notes = []
         if p.get("nocache") or top.get("nocache"):
-            notes.append("Cache counts full / 缓存不省钱")
+            notes.append("缓存不省钱 / Full-rate cache")
         if p.get("night") or top.get("night"):
-            notes.append("Night discount / 夜间折")
+            notes.append("夜间折 / Night discount")
         if p.get("promo"):
-            notes.append("Promo / 限时价")
+            notes.append("限时价 / Promo")
 
         entry = {
             "provider": p.get("provider") or "",
@@ -131,7 +131,7 @@ def build_coding_plans_md(plans_data: dict[str, Any], now_str: str) -> str:
             "eq_cny": eq_cny,
             "mult": mult,
             "src": src_label(top),
-            "notes": "; ".join(notes) or "—",
+            "notes": "；".join(notes) or "—",
         }
         if p.get("domestic"):
             rows_cn.append(entry)
@@ -143,7 +143,7 @@ def build_coding_plans_md(plans_data: dict[str, Any], now_str: str) -> str:
 
     def render_table(rows: list[dict[str, Any]]) -> list[str]:
         out = [
-            "| Provider & Tier / 渠道与档位 | Monthly Fee / 月费 | Top Included Model / 主力模型 | Est. Monthly Quota (95% Cache) / 95%缓存月可用 | Equiv. Official API Value / 等值官价 | Value Multiple / 折算倍数 | Source / 数据来源 | Notes / 关键提示 | Live Page / 实时页 |",
+            "| 渠道与档位 / Provider & Tier | 月费 / Monthly | 主力模型 / Top Model | 95%缓存月可用 / Monthly Quota | 等值官价 / API Value | 折算倍数 / Multiple | 数据来源 / Source | 关键提示 / Notes | 实时页 / Live |",
             "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
         ]
         for r in rows:
@@ -154,36 +154,37 @@ def build_coding_plans_md(plans_data: dict[str, Any], now_str: str) -> str:
             live_url = f"{BASE_URL}/plans/{r['slug']}"
             md_url = f"{BASE_URL}/plans/{r['slug']}.md"
             out.append(
-                f"| **{esc(r['provider'])}** · {esc(r['tier'])} | {esc(fee)} | {esc(r['top_model'])} | {yi_str} | {eq_str} | {mult_str} | {esc(r['src'])} | {esc(r['notes'])} | [Detail]({live_url}) · [.md]({md_url}) |"
+                f"| **{esc(r['provider'])}** · {esc(r['tier'])} | {esc(fee)} | {esc(r['top_model'])} | {yi_str} | {eq_str} | {mult_str} | {esc(r['src'])} | {esc(r['notes'])} | [详情]({live_url}) · [.md]({md_url}) |"
             )
         return out
 
     lines = [
-        "# AI Coding Plans & Token Plans Benchmark (95% Cache Scenario)",
         "# 主流 AI 编程套餐与 Token Plan 横向对比表（95% 缓存场景）",
         "",
-        f"> **Updated / 更新时间**: `{observed} (UTC+8)` · **FX / 参考汇率**: `1 USD = {usd_cny:.4f} CNY`  ",
-        f"> **Live Interactive Calculator / 实时交互比价页**: <{BASE_URL}/plans> · English portal: <{BASE_URL}/en>  ",
-        "> **Scenario / 计算前提**: Typical agentic coding workload with **95% prompt cache hit rate** and **0.5% output share** (the remaining 4.5% is fresh input). Plans marked `Cache counts full / 缓存不省钱` deduct cached tokens at full rate and lose significant effective quota in long-context coding sessions.",
+        f"> **AI Coding Plans & Token Plans Benchmark (95% Cache Scenario)** — 同步自 [模真真（Mozhenzhen）]({BASE_URL}/plans)  ",
+        f"> **更新时间 / Updated**: `{observed} (UTC+8)` · **参考汇率 / FX**: `1 USD = {usd_cny:.4f} CNY`  ",
+        f"> **交互比价页 / Live Calculator**: <{BASE_URL}/plans>  ",
+        "> **计算前提 / Scenario**: 按典型 Agent 编程场景测算（**95% Prompt 缓存命中**、4.5% 新输入、0.5% 输出）。标注 `缓存不省钱` 的套餐读缓存仍按全量扣减额度，在长上下文编程任务中实际可用量会大幅缩水。",
         "> ",
-        "> **Attribution / 数据来源说明**: Official quota formulas take top priority, followed by MoZhenZhen controlled measurements, and open-source community quota observations from [codingplan.fyi](https://codingplan.fyi) (MIT) and [realapipricing.com](https://realapipricing.com) (MIT) where vendors do not disclose numeric caps.",
+        "> **来源与署名 / Attribution**: 官方公布用量公式优先，其次为模真真实测数据；对未公布官方用量公式的档位，参考 [codingplan.fyi](https://codingplan.fyi)（MIT）与 [realapipricing.com](https://realapipricing.com)（MIT）公开实测并逐行署名。",
         "",
-        f"## 1. China Direct-Buy Personal Plans / 国内可直接购买个人套餐 ({len(rows_cn)} tiers)",
+        f"## 1. 国内可直接购买个人套餐 / China Direct-Buy Personal Plans（{len(rows_cn)} 档）",
         "",
         *render_table(rows_cn),
         "",
-        f"## 2. Global Personal Subscriptions & IDE Plans / 海外个人会员与编程套餐 ({len(rows_global)} tiers)",
+        f"## 2. 海外个人会员与编程套餐 / Global Personal Subscriptions & IDE Plans（{len(rows_global)} 档）",
         "",
         *render_table(rows_global),
         "",
         "---",
         "",
-        "### How to Query Live Data / 如何查询最新实时数据",
+        "### 如何查询最新实时数据 / Query Live Data",
         "",
-        f"- Web Calculator (supports 0% / 50% / 95% / 99% cache toggle, night-time pricing, multi-model filter): <{BASE_URL}/plans>",
-        f"- All Plans Overview: <{BASE_URL}/plans/all>",
-        f"- AI Assistant (Skill + 22 Read-Only MCP Tools, no login / no API key): <{BASE_URL}/ai-assistant>",
-        f"- Universal Agent Skill (`SKILL.md`): <{BASE_URL}/SKILL.md> · GitHub: <https://github.com/mozhenzhen/mozhenzhen-skill>",
+        f"- 交互式比价计算器（支持切换 0% / 50% / 95% / 99% 缓存、夜间折与多模型筛选）：<{BASE_URL}/plans>",
+        f"- 全部在售套餐总表：<{BASE_URL}/plans/all>",
+        f"- AI 助手免密钥实时查询（Skill + 22 项只读 MCP 工具）：<{BASE_URL}/ai-assistant>",
+        f"- 通用 Agent Skill：`{BASE_URL}/SKILL.md` · GitHub：<https://github.com/mozhenzhen/mozhenzhen-skill>",
+        "- 命令行验真工具（CLI）：<https://github.com/mozhenzhen/mozhenzhen-cli>",
     ]
     return "\n".join(lines) + "\n"
 
@@ -203,28 +204,28 @@ def build_free_quotas_md(wool: dict[str, Any], relays: dict[str, Any], now: dt.d
             v = float(o["value_yuan"])
             return f"≈¥{v:.2f}".rstrip("0").rstrip(".")
         amt = f"{o.get('amount') or ''}{o.get('unit') or ''}".strip()
-        return amt or "Free tier / 免费额度"
+        return amt or "免费额度 / Free tier"
 
     def render_offer_table(items: list[dict[str, Any]], include_end: bool = False) -> list[str]:
-        cols = "| Vendor / 厂商 | Free Quota / 免费额度 | API? | Key Models & Conditions / 说明与条件 | Official Link / 官方入口 | Step-by-Step Guide / 领取指引 |"
+        cols = "| 厂商 / Vendor | 免费额度 / Free Quota | 形态 / API | 说明与条件 / Models & Terms | 官方入口 / Official | 领取指引 / Guide |"
         sep = "| --- | --- | --- | --- | --- | --- |"
         if include_end:
-            cols = "| Vendor / 厂商 | Free Quota / 免费额度 | API? | Ends / 截止 | Key Models & Conditions / 说明与条件 | Official Link / 官方入口 | Step-by-Step Guide / 领取指引 |"
+            cols = "| 厂商 / Vendor | 免费额度 / Free Quota | 形态 / API | 截止 / Ends | 说明与条件 / Models & Terms | 官方入口 / Official | 领取指引 / Guide |"
             sep = "| --- | --- | --- | --- | --- | --- | --- |"
         out = [cols, sep]
         for o in items:
-            api_flag = "Yes / API" if o.get("api") else "Web/App"
+            api_flag = "支持 API" if o.get("api") else "网页/客户端"
             models = ", ".join(m.get("name", "") for m in (o.get("models") or [])[:4] if m.get("name"))
             gives = esc(o.get("gives") or "")
             if models:
-                gives = f"{gives} (Models: {esc(models)})"
+                gives = f"{gives}（模型：{esc(models)}）"
             claim = o.get("claim_url") or o.get("doc_url") or ""
-            claim_md = f"[Official]({claim})" if claim else "—"
+            claim_md = f"[官网]({claim})" if claim else "—"
             guide_url = f"{BASE_URL}/wool/{o['slug']}"
             md_url = f"{BASE_URL}/wool/{o['slug']}.md"
-            guide_md = f"[Guide]({guide_url}) · [.md]({md_url})"
+            guide_md = f"[指引]({guide_url}) · [.md]({md_url})"
             if include_end:
-                end_str = str(o.get("ends_at") or "TBD")[:10]
+                end_str = str(o.get("ends_at") or "待定")[:10]
                 out.append(f"| **{esc(o.get('vendor'))}** | {esc(fmt_amount(o))} | {api_flag} | {end_str} | {gives} | {claim_md} | {guide_md} |")
             else:
                 out.append(f"| **{esc(o.get('vendor'))}** | {esc(fmt_amount(o))} | {api_flag} | {gives} | {claim_md} | {guide_md} |")
@@ -232,35 +233,35 @@ def build_free_quotas_md(wool: dict[str, Any], relays: dict[str, Any], now: dt.d
 
     api_count = sum(1 for o in offers if o.get("api"))
     lines = [
-        "# Verified Official Free AI Quotas & Community Free Relays",
         "# 官方免费 AI 额度与社区公益站实核清单",
         "",
-        f"> **Updated / 更新时间**: `{verified} (UTC+8)`  ",
-        f"> **Active Official Free Offers / 在架有效官方免费额度**: `{len(offers)}` items (`{api_count}` with free API access) + `{len(paid_offers)}` paid-member extra perks  ",
-        f"> **Active Community Free Relays / 活跃社区公益站**: `{len(community)}` sites (all listed below)  ",
-        f"> **Live Tracker with Screenshot Guides / 带官网截图指引的实时页面**: <{BASE_URL}/wool>",
+        f"> **Verified Official Free AI Quotas & Community Free Relays** — 同步自 [模真真（Mozhenzhen）]({BASE_URL}/wool)  ",
+        f"> **更新时间 / Updated**: `{verified} (UTC+8)`  ",
+        f"> **在架有效官方免费额度 / Active Official Offers**: `{len(offers)}` 项（其中 `{api_count}` 项支持免费 API）+ `{len(paid_offers)}` 项付费会员加赠福利  ",
+        f"> **活跃社区公益站 / Active Community Relays**: `{len(community)}` 家（下方全量列出）  ",
+        f"> **实时图文指引页 / Live Tracker**: <{BASE_URL}/wool> · <{BASE_URL}/free-relays>",
         "",
-        "> **Verification Policy / 核实说明**: Every official entry links directly to the vendor's primary announcement or console page. Expired promotions are automatically filtered out on daily sync.",
+        "> **核实说明 / Verification Policy**: 每项官方条目均直链厂商一手公告或控制台页面；已过期活动会在每日同步中自动剔除。",
         "",
-        f"## 1. Daily Refreshing Free Quotas / 每日刷新免费额度 ({len(by_cycle['day'])})",
+        f"## 1. 每日刷新免费额度 / Daily Refreshing Free Quotas（{len(by_cycle['day'])} 项）",
         "",
         *render_offer_table(by_cycle["day"]),
         "",
-        f"## 2. Monthly Refreshing Free Quotas & Student Grants / 每月刷新与学生认证额度 ({len(by_cycle['month'])})",
+        f"## 2. 每月刷新与学生认证额度 / Monthly & Student Grants（{len(by_cycle['month'])} 项）",
         "",
         *render_offer_table(by_cycle["month"]),
         "",
-        f"## 3. New-User & One-Time Trial Credits / 新用户与一次性体验额度 ({len(by_cycle['new'])})",
+        f"## 3. 新用户与一次性体验额度 / New-User & One-Time Trial Credits（{len(by_cycle['new'])} 项）",
         "",
         *render_offer_table(by_cycle["new"]),
         "",
-        f"## 4. Active Limited-Time Official Campaigns / 当前有效限时官方活动 ({len(by_cycle['limited'])})",
+        f"## 4. 当前有效限时官方活动 / Active Limited-Time Campaigns（{len(by_cycle['limited'])} 项）",
         "",
         *render_offer_table(by_cycle["limited"], include_end=True),
         "",
-        f"## 5. Paid-Member Extra Perks / 付费会员隐藏加赠福利 ({len(paid_offers)})",
+        f"## 5. 付费会员隐藏加赠福利 / Paid-Member Extra Perks（{len(paid_offers)} 项）",
         "",
-        "| Vendor / 厂商 | Extra Perk / 额外福利 | Eligibility / 领取条件 | Details / 详情 |",
+        "| 厂商 / Vendor | 额外福利 / Extra Perk | 领取条件 / Eligibility | 详情 / Details |",
         "| --- | --- | --- | --- |",
     ]
     for o in paid_offers:
@@ -270,30 +271,31 @@ def build_free_quotas_md(wool: dict[str, Any], relays: dict[str, Any], now: dt.d
 
     lines.extend([
         "",
-        f"## 6. Community Free Relays (Personal Testing Only · All {len(community)} Active Sites) / 社区公益站全量清单（仅限个人测试）",
+        f"## 6. 社区公益站全量清单（仅限个人测试 · 共 {len(community)} 家）/ Community Free Relays",
         "",
-        "> **Privacy Notice / 隐私提醒**: Community free relays are operated by independent contributors; some may log prompts or route through shared quotas. **Never send proprietary code, customer data, or production traffic through community relays.** Daily-checked interactive status: "
-        f"<{BASE_URL}/free-relays>.",
+        "> **隐私提醒 / Privacy Notice**: 社区公益站由独立维护者运营，部分站点可能记录请求或使用共享额度。**请勿向公益站发送专有代码、客户隐私数据或生产业务流量。** 每日核查实时状态见 "
+        f"<{BASE_URL}/free-relays>。",
         "",
-        "| Site / 站点 | Type / 类型 | Access / 门槛 | Summary / 说明 | Live Status / 实时页 |",
+        "| 站点 / Site | 类型 / Type | 门槛 / Access | 说明 / Summary | 实时页 / Live |",
         "| --- | --- | --- | --- | --- |",
     ])
     for r in community:
         access = " / ".join(r.get("access") or []) or "—"
         lines.append(
-            f"| **{esc(r.get('name'))}** | {esc(r.get('use_kind') or 'text')} | {esc(access)} | {esc(r.get('summary') or '')} | [Check]({BASE_URL}/free-relays/{r['id']}) |"
+            f"| **{esc(r.get('name'))}** | {esc(r.get('use_kind') or 'text')} | {esc(access)} | {esc(r.get('summary') or '')} | [查看]({BASE_URL}/free-relays/{r['id']}) |"
         )
 
     lines.extend([
         "",
         "---",
         "",
-        "### How to Query Live Data / 如何查询最新实时数据",
+        "### 如何查询最新实时数据 / Query Live Data",
         "",
-        f"- Live Official Free Quotas Tracker: <{BASE_URL}/wool>",
-        f"- Live Community Free Relays Status: <{BASE_URL}/free-relays>",
-        f"- AI Assistant (Skill + 22 Read-Only MCP Tools, no login / no API key): <{BASE_URL}/ai-assistant>",
-        f"- Universal Agent Skill (`SKILL.md`): <{BASE_URL}/SKILL.md> · GitHub: <https://github.com/mozhenzhen/mozhenzhen-skill>",
+        f"- 官方免费额度实时追踪页：<{BASE_URL}/wool>",
+        f"- 社区公益站实时状态页：<{BASE_URL}/free-relays>",
+        f"- AI 助手免密钥实时查询（Skill + 22 项只读 MCP 工具）：<{BASE_URL}/ai-assistant>",
+        f"- 通用 Agent Skill：`{BASE_URL}/SKILL.md` · GitHub：<https://github.com/mozhenzhen/mozhenzhen-skill>",
+        "- 命令行验真工具（CLI）：<https://github.com/mozhenzhen/mozhenzhen-cli>",
     ])
 
     return "\n".join(lines) + "\n"
@@ -307,50 +309,51 @@ def build_startup_cloud_credits_md(credits_data: dict[str, Any], now_str: str) -
 
     def render_credit_table(rows: list[dict[str, Any]]) -> list[str]:
         out = [
-            "| Vendor & Program / 厂商与扶持计划 | Max Grant / 最高额度 | Category / 类别 | Self-Funded OK? / 自筹可申 | Partner Code Needed? / 需推荐码 | Key Eligibility & Duration / 条件与期限 | Links / 入口 |",
+            "| 厂商与扶持计划 / Vendor & Program | 最高额度 / Max Grant | 类别 / Category | 自筹可申 / Self-Funded | 申请方式 / Access | 条件与期限 / Terms & Duration | 入口 / Links |",
             "| --- | --- | --- | --- | --- | --- | --- |",
         ]
         for r in rows:
-            sf = "Yes" if r.get("self_funded_eligible") else "VC / Incubator"
-            partner = "Yes" if r.get("requires_partner_code") else "Direct"
+            sf = "支持自筹" if r.get("self_funded_eligible") else "需融资/孵化器"
+            partner = "需推荐码" if r.get("requires_partner_code") else "官网直申"
             summary = esc(r.get("duration_summary") or r.get("summary") or "")
             official = r.get("official_url") or ""
             detail_path = r.get("url") or f"/startup/credits/{r.get('slug', '')}"
             detail_url = f"{BASE_URL}{detail_path}" if detail_path.startswith("/") else detail_path
             link_parts = []
             if official:
-                link_parts.append(f"[Official]({official})")
-            link_parts.append(f"[Guide]({detail_url})")
+                link_parts.append(f"[官网]({official})")
+            link_parts.append(f"[指南]({detail_url})")
             out.append(
                 f"| **{esc(r.get('vendor_name'))}** · {esc(r.get('program_name'))} | **{esc(r.get('max_credit_display'))}** | {esc(r.get('category_label') or r.get('category'))} | {sf} | {partner} | {summary} | {' · '.join(link_parts)} |"
             )
         return out
 
     lines = [
-        "# Verified AI & Cloud Startup Credit Programs (Equity-Free)",
         "# 国内外大厂 AI 与云算力创业扶持包实核清单（免股权）",
         "",
-        f"> **Updated / 更新时间**: `{now_str} (UTC+8)`  ",
-        f"> **Active Verified Programs / 在架实核扶持包**: `{len(items)}` programs (`{len(global_items)}` global + `{len(china_items)}` China; `{self_funded_count}` open to bootstrapped / self-funded teams without VC backing)  ",
-        f"> **Live Interactive Directory & First-Year Startup Cost Calculator / 实时目录与起步算账器**: <{BASE_URL}/startup> · <{BASE_URL}/startup/calculator>",
+        f"> **Verified AI & Cloud Startup Credit Programs (Equity-Free)** — 同步自 [模真真（Mozhenzhen）]({BASE_URL}/startup)  ",
+        f"> **更新时间 / Updated**: `{now_str} (UTC+8)`  ",
+        f"> **在架实核扶持包 / Active Programs**: `{len(items)}` 项（`{len(global_items)}` 项全球/出海 + `{len(china_items)}` 项国内；`{self_funded_count}` 项支持自筹无融资团队直申）  ",
+        f"> **实时目录与首年成本算账器 / Live Directory & Calculator**: <{BASE_URL}/startup> · <{BASE_URL}/startup/calculator>",
         "",
-        "> **Verification Policy / 核实说明**: Every program below is checked against the vendor's primary official terms; discontinued programs are removed rather than padded. Remember that startup cloud credits are non-guaranteed grants—budget cash conservatively before relying on them.",
+        "> **核实说明 / Verification Policy**: 下方项目均依据厂商官网一手条款核对，已停止申请的计划会直接下线不凑数。云扶持额度以实际审批结果为准，规划预算时请按现金开销留足余量。",
         "",
-        f"## 1. Global Cloud, AI API & Dev-Tool Startup Grants / 全球与出海大厂扶持 ({len(global_items)})",
+        f"## 1. 全球与出海大厂扶持 / Global Cloud, AI & Dev-Tool Grants（{len(global_items)} 项）",
         "",
         *render_credit_table(global_items),
         "",
-        f"## 2. China Cloud & Foundation Model Startup Grants / 国内大厂与大模型算力扶持 ({len(china_items)})",
+        f"## 2. 国内大厂与大模型算力扶持 / China Domestic Cloud & Model Grants（{len(china_items)} 项）",
         "",
         *render_credit_table(china_items),
         "",
         "---",
         "",
-        "### How to Query Live Data / 如何查询最新实时数据",
+        "### 如何查询最新实时数据 / Query Live Data",
         "",
-        f"- Startup Credits & OPC Policies Hub: <{BASE_URL}/startup>",
-        f"- First-Year AI Startup Cost Calculator: <{BASE_URL}/startup/calculator>",
-        f"- Query via MCP Tool `search_startup_cloud_credits` & `estimate_startup_plan` (no login / no API key): <{BASE_URL}/ai-assistant>",
+        f"- 创业云扶持包与 OPC 政策目录：<{BASE_URL}/startup>",
+        f"- AI 创业首年成本算账器：<{BASE_URL}/startup/calculator>",
+        f"- 通过免密钥 MCP 工具 `search_startup_cloud_credits` 与 `estimate_startup_plan` 实时查询：<{BASE_URL}/ai-assistant>",
+        "- 通用 Agent Skill：<https://github.com/mozhenzhen/mozhenzhen-skill> · 命令行验真 CLI：<https://github.com/mozhenzhen/mozhenzhen-cli>",
     ]
     return "\n".join(lines) + "\n"
 
@@ -382,14 +385,14 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
         if len(rows) < 2:
             continue
         rows_sorted = sorted(rows, key=lambda r: float(r["cny_reference"]))
-        cheapest = rows_sorted[0]
+        lowest = rows_sorted[0]
         us_rows = [r for r in rows if r.get("region_code") == "US"]
         us_web = [r for r in us_rows if r.get("price_channel") == "web"]
         global_web = [r for r in rows if r.get("region_code") == "global" and r.get("price_channel") == "web"]
         baseline_pool = us_web or global_web or us_rows
         us_ref = sorted(baseline_pool, key=lambda r: float(r["cny_reference"]))[0] if baseline_pool else None
 
-        min_cny = float(cheapest["cny_reference"])
+        min_cny = float(lowest["cny_reference"])
         us_cny = float(us_ref["cny_reference"]) if us_ref else None
         save_pct = ((us_cny - min_cny) / us_cny * 100.0) if (us_cny and us_cny > min_cny) else 0.0
 
@@ -399,7 +402,7 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
             "plan_code": plan_code,
             "display_name": display_name,
             "region_count": len({(r.get("region_code"), r.get("price_channel")) for r in rows}),
-            "cheapest": cheapest,
+            "lowest": lowest,
             "us_ref": us_ref,
             "min_cny": min_cny,
             "us_cny": us_cny,
@@ -407,22 +410,24 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
         })
 
     summary_rows.sort(key=lambda r: (-r["region_count"], r["prod_name"], r["min_cny"]))
+    product_count = len({x.get("ai_product_code") for x in items if x.get("ai_product_code")})
+    region_total = len({x.get("region_code") for x in items if x.get("region_code")})
 
     lines = [
-        "# Global Official AI Subscription Regional Price Benchmark (Monthly Tiers)",
         "# 主流 AI 官方订阅全球各地区价格横比表（按月档位）",
         "",
-        f"> **Updated / 更新时间**: `{now_str} (UTC+8)`  ",
-        f"> **Coverage / 覆盖范围**: `{len(items)}` verified regional official price points across `{len(summary_rows)}` multi-region monthly plans (Web, App Store & Google Play official channels)  ",
-        f"> **Live Regional Price Explorer / 全球官方订阅实时比价页**: <{BASE_URL}/ai-accounts/official-prices>",
+        f"> **Global Official AI Subscription Regional Price Benchmark (Monthly Tiers)** — 同步自 [模真真（Mozhenzhen）]({BASE_URL}/ai-accounts/official-prices)  ",
+        f"> **更新时间 / Updated**: `{now_str} (UTC+8)`  ",
+        f"> **覆盖范围 / Coverage**: `{len(items)}` 条实核官方地区报价，覆盖 `{product_count}` 款产品 / `{region_total}` 个国家及地区、汇总 `{len(summary_rows)}` 档多地区月付方案（官网、App Store 与 Google Play 渠道）  ",
+        f"> **全球官方订阅实时比价页 / Live Explorer**: <{BASE_URL}/ai-accounts/official-prices>",
         "",
-        "> **Note / 说明**: Regional pricing depends on official store region, local payment eligibility, and local tax rules. Always check channel fees (App Store / Google Play vs. Web) before subscribing.",
+        "> **说明 / Note**: 地区官价受官方商店分区、本地支付方式与当地税费规则影响；订阅前请核对网页端与 App Store / Google Play 渠道差价及官方条款。",
         "",
-        "| Product & Plan / 产品与档位 | Regions Tracked / 覆盖地区渠道 | Lowest Verified Official Price / 最低官价地区 | US / Global Baseline / 美区或全球基准价 | Diff vs. Baseline / 差价 | Live Breakdown / 实时明细 |",
+        "| 产品与档位 / Product & Plan | 覆盖地区渠道 / Regions | 最低官价地区 / Lowest Official | 美区或全球基准价 / US or Global Baseline | 差价 / Diff | 实时明细 / Live |",
         "| --- | --- | --- | --- | --- | --- |",
     ]
     for r in summary_rows:
-        ch = r["cheapest"]
+        ch = r["lowest"]
         ch_orig = fmt_orig_price(ch.get("currency", ""), ch.get("price_amount"))
         ch_str = f"**{fmt_cny(r['min_cny'])}** ({esc(ch.get('region_code'))} · {esc(ch_orig)} · {esc(ch.get('price_channel'))})"
         if r["us_ref"] is not None:
@@ -431,21 +436,22 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
             u_str = f"{fmt_cny(r['us_cny'])} ({esc(u.get('region_code'))} · {esc(u_orig)} · {esc(u.get('price_channel'))})"
         else:
             u_str = "—"
-        diff_str = f"-{r['save_pct']:.0f}%" if r["save_pct"] >= 1.0 else "Same"
+        diff_str = f"-{r['save_pct']:.0f}%" if r["save_pct"] >= 1.0 else "同价"
         detail_url = f"{BASE_URL}/ai-accounts/official-prices/{r['prod_code']}/{r['plan_code']}"
         md_url = f"{detail_url}.md"
         lines.append(
-            f"| **{esc(r['prod_name'])}** · {esc(r['display_name'])} | {r['region_count']} | {ch_str} | {u_str} | {diff_str} | [All Regions]({detail_url}) · [.md]({md_url}) |"
+            f"| **{esc(r['prod_name'])}** · {esc(r['display_name'])} | {r['region_count']} | {ch_str} | {u_str} | {diff_str} | [全地区]({detail_url}) · [.md]({md_url}) |"
         )
 
     lines.extend([
         "",
         "---",
         "",
-        "### How to Query Live Data / 如何查询最新实时数据",
+        "### 如何查询最新实时数据 / Query Live Data",
         "",
-        f"- Interactive Regional Official Price Matrix: <{BASE_URL}/ai-accounts/official-prices>",
-        f"- Query any country/region via MCP Tool `compare_official_subscription_prices` (no login / no API key): <{BASE_URL}/ai-assistant>",
+        f"- 全球官方订阅交互比价页：<{BASE_URL}/ai-accounts/official-prices>",
+        f"- 通过免密钥 MCP 工具 `compare_official_subscription_prices` 按国家及地区实时查询：<{BASE_URL}/ai-assistant>",
+        "- 通用 Agent Skill：<https://github.com/mozhenzhen/mozhenzhen-skill> · 命令行验真 CLI：<https://github.com/mozhenzhen/mozhenzhen-cli>",
     ])
     return "\n".join(lines) + "\n"
 
