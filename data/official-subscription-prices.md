@@ -1,7 +1,7 @@
 # Global Official AI Subscription Regional Price Benchmark (Monthly Tiers)
 # 主流 AI 官方订阅全球各地区价格横比表（按月档位）
 
-> **Updated / 更新时间**: `2026-12-22 23:26 (UTC+8)`  
+> **Updated / 更新时间**: `2026-12-23 10:43 (UTC+8)`  
 > **Coverage / 覆盖范围**: `1933` verified regional official price points across `62` multi-region monthly plans (Web, App Store & Google Play official channels)  
 > **Live Regional Price Explorer / 全球官方订阅实时比价页**: <https://mozhenzhen.com/ai-accounts/official-prices>
 

@@ -1,7 +1,7 @@
 # Verified AI & Cloud Startup Credit Programs (Equity-Free)
 # 国内外大厂 AI 与云算力创业扶持包实核清单（免股权）
 
-> **Updated / 更新时间**: `2026-12-22 23:26 (UTC+8)`  
+> **Updated / 更新时间**: `2026-12-23 10:43 (UTC+8)`  
 > **Active Verified Programs / 在架实核扶持包**: `30` programs (`22` global + `8` China; `23` open to bootstrapped / self-funded teams without VC backing)  
 > **Live Interactive Directory & First-Year Startup Cost Calculator / 实时目录与起步算账器**: <https://mozhenzhen.com/startup> · <https://mozhenzhen.com/startup/calculator>
 
