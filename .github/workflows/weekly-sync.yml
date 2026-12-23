@@ -21,6 +21,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check regional price comparisons
+        run: python3 -B -m unittest
+
       - name: Sync public tables from mozhenzhen.com
         run: python3 scripts/sync_public_data.py
 

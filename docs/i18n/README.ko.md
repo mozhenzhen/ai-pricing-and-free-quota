@@ -49,12 +49,14 @@
 
 ## 데이터 목록 개요
 
-| 데이터 파일 | 포함 내용 및 실시간 규모 | 동기화 주기 | 공식 사이트 인터랙티브 페이지 |
+[매일 갱신되는 데이터 표](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 데이터 파일 | 집계 기준일 · 2026-12-23 | 동기화 주기 | 공식 사이트 인터랙티브 페이지 |
 | --- | --- | --- | --- |
-| **[AI 코딩 플랜 및 Token Plan 비교표](../../data/coding-plans.md)** | 판매 중인 개인 플랜 `141`개(`45`개 벤더 포함), 95% Prompt 캐시 코딩 시나리오 기준으로 월 사용 가능 Token 및 등가 공식 가격 배수를 통일 환산, "캐시로 절약되지 않는" 플랜과 야간 할인 명시 | 매일 동기화(10:00 UTC+8) | [플랜 비교](https://mozhenzhen.com/ko/plans) |
-| **[공식 무료 AI 할당량 및 무료 중계소 목록](../../data/free-ai-quotas.md)** | 공식 무료 AI 할당량 `124`개(매일 갱신, 월간/학생, 신규 체험 크레딧, 기간 한정 이벤트 포함, 그중 `61`개는 무료 API 포함) + 멤버십 추가 혜택 `27`개 + 활성 커뮤니티 무료 중계소 `102`개 | 매일 동기화(10:00 UTC+8) | [일일 무료 혜택](https://mozhenzhen.com/ko/wool) · [무료 중계소 목록](https://mozhenzhen.com/ko/free-relays) |
+| **[AI 코딩 플랜 및 Token Plan 비교표](../../data/coding-plans.md)** | 판매 중인 개인 플랜 `143`개(`46`개 벤더 포함), 95% Prompt 캐시 코딩 시나리오 기준으로 월 사용 가능 Token 및 등가 공식 가격 배수를 통일 환산, "캐시로 절약되지 않는" 플랜과 야간 할인 명시 | 매일 동기화(10:00 UTC+8) | [플랜 비교](https://mozhenzhen.com/ko/plans) |
+| **[공식 무료 AI 할당량 및 무료 중계소 목록](../../data/free-ai-quotas.md)** | 공식 무료 AI 할당량 `124`개(매일 갱신, 월간/학생, 신규 체험 크레딧, 기간 한정 이벤트 포함, 그중 `61`개는 무료 API 포함) + 멤버십 추가 혜택 `27`개 + 활성 커뮤니티 무료 중계소 `103`개 | 매일 동기화(10:00 UTC+8) | [일일 무료 혜택](https://mozhenzhen.com/ko/wool) · [무료 중계소 목록](https://mozhenzhen.com/ko/free-relays) |
 | **[AI 및 클라우드 컴퓨팅 창업 지원 패키지(지분 없음)](../../data/startup-cloud-credits.md)** | 공식 사이트에서 실제 확인한 무지분 AI/클라우드 컴퓨팅 창업 크레딧 `30`개(글로벌/해외 `22`개 + 국내 `8`개; `23`개는 자기자본·무투자 팀도 직접 신청 가능) | 매일 동기화(10:00 UTC+8) | [AI 창업 지원](https://mozhenzhen.com/ko/startup) |
-| **[글로벌 공식 구독 지역별 가격 횡단 비교](../../data/official-subscription-prices.md)** | 공식 구독 지역별 가격 `1,900+`건(실제 확인 `1,933`건, 주요 AI 제품 `26`종 / `163`개 국가 및 지역 포함, 공식 사이트, App Store, Google Play 채널 포함) | 매일 동기화(10:00 UTC+8) | [공식 구독 비교](https://mozhenzhen.com/ko/ai-accounts/official-prices) |
+| **[글로벌 공식 구독 지역별 가격 횡단 비교](../../data/official-subscription-prices.md)** | 공식 구독 지역별 가격 `1,900+`건(실제 확인 `1,933`건, 주요 AI 제품 `26`종 / `162`개 국가 및 지역 포함, 공식 사이트, App Store, Google Play 채널 포함) | 매일 동기화(10:00 UTC+8) | [공식 구독 비교](https://mozhenzhen.com/ko/ai-accounts/official-prices) |
 | **[API 중계 제공업체 모델 검증 방법 및 공개 통계](../../data/verification-methodology.md)** | 공식 기준 샘플에 기반한 다회 독립 샘플링 기준, 과거 주기 거시 검증 데이터, 구매 전 4단계 자가 점검 체크리스트 설명 | 정기 업데이트 | [모델 검증](https://mozhenzhen.com/ko/verify) |
 
 ---
@@ -75,7 +77,7 @@
 | 항목 | 구매 전에 먼저 확인해야 하는 이유 | 관련 데이터 및 인터랙티브 도구 |
 | --- | --- | --- |
 | **캐시 환산 격차** | Claude Code, Codex, Cursor, Cline 등 코딩 어시스턴트는 긴 컨텍스트에서 캐시 적중률이 흔히 90%–99%에 달합니다. 캐시 읽기를 전액 과금하는 플랜과 할인 과금하는 플랜은 같은 가격대에서 실제 사용 가능량 차이가 열 배 이상 벌어질 수 있습니다 | [`data/coding-plans.md`](../../data/coding-plans.md) · [플랜 비교 계산기](https://mozhenzhen.com/ko/plans) |
-| **무료 할당량 노이즈 제거** | 매일 동기화로 만료된 이벤트를 자동 제거하고, API 호출 가능 여부와 웹 전용 여부를 구분하며, 활성 커뮤니티 무료 중계소 `102`개 전체를 나열합니다(개인 비민감 테스트 전용) | [`data/free-ai-quotas.md`](../../data/free-ai-quotas.md) · [일일 무료 혜택](https://mozhenzhen.com/ko/wool) |
+| **무료 할당량 노이즈 제거** | 매일 동기화로 만료된 이벤트를 자동 제거하고, API 호출 가능 여부와 웹 전용 여부를 구분하며, 활성 커뮤니티 무료 중계소 전체를 나열합니다(개인 비민감 테스트 전용) | [`data/free-ai-quotas.md`](../../data/free-ai-quotas.md) · [일일 무료 혜택](https://mozhenzhen.com/ko/wool) |
 | **창업 컴퓨팅 예산** | "자기자본·무투자 직접 신청 지원"과 "추천 코드/인큐베이터 필요" 조건을 구분해, 독립 개발자와 초기 팀이 첫해 현금 지출과 함께 계산할 수 있도록 합니다 | [`data/startup-cloud-credits.md`](../../data/startup-cloud-credits.md) · [첫해 비용 계산기](https://mozhenzhen.com/ko/startup/calculator) |
 | **지역별 공식 가격 및 검증** | 같은 AI 공식 구독도 국가 및 지역과 스토어 채널에 따라 뚜렷한 가격 차이가 있습니다. 서드파티 중계 제공업체를 이용하기 전에는 과거 공개 보고서와 소액 실측 검증을 함께 활용할 것을 권장합니다 | [`data/official-subscription-prices.md`](../../data/official-subscription-prices.md) · [`data/verification-methodology.md`](../../data/verification-methodology.md) |
 

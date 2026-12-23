@@ -49,12 +49,14 @@
 
 ## 資料目錄總覽
 
-| 資料檔案 | 涵蓋內容與即時規模 | 同步頻率 | 官網互動頁 |
+[每日更新的資料表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 資料檔案 | 資料快照 · 2026-12-23 | 同步頻率 | 官網互動頁 |
 | --- | --- | --- | --- |
-| **[AI 程式設計方案與 Token Plan 比較表](../../data/coding-plans.md)** | `141` 款在售個人方案（涵蓋 `45` 家廠商），按 95% Prompt 快取撰寫程式碼情境統一換算每月可用 Token 與等值官價倍數，明確標示「快取不省錢」與夜間折扣 | 每日同步（10:00 UTC+8） | [方案比價](https://mozhenzhen.com/zh-hant/plans) |
-| **[官方免費 AI 額度與公益站清單](../../data/free-ai-quotas.md)** | `124` 項官方免費 AI 額度（含每日刷新、按月／學生、新人體驗金與限時活動，其中 `61` 項含免費 API）+ `27` 項會員加贈 + `102` 個活躍社群公益站 | 每日同步（10:00 UTC+8） | [每日領羊毛](https://mozhenzhen.com/zh-hant/wool) · [公益站列表](https://mozhenzhen.com/zh-hant/free-relays) |
+| **[AI 程式設計方案與 Token Plan 比較表](../../data/coding-plans.md)** | `143` 款在售個人方案（涵蓋 `46` 家廠商），按 95% Prompt 快取撰寫程式碼情境統一換算每月可用 Token 與等值官價倍數，明確標示「快取不省錢」與夜間折扣 | 每日同步（10:00 UTC+8） | [方案比價](https://mozhenzhen.com/zh-hant/plans) |
+| **[官方免費 AI 額度與公益站清單](../../data/free-ai-quotas.md)** | `124` 項官方免費 AI 額度（含每日刷新、按月／學生、新人體驗金與限時活動，其中 `61` 項含免費 API）+ `27` 項會員加贈 + `103` 個活躍社群公益站 | 每日同步（10:00 UTC+8） | [每日領羊毛](https://mozhenzhen.com/zh-hant/wool) · [公益站列表](https://mozhenzhen.com/zh-hant/free-relays) |
 | **[AI 與雲端算力創業扶持包（無股權）](../../data/startup-cloud-credits.md)** | `30` 項官網實際核實的無股權 AI／雲端算力創業額度（`22` 項全球／出海 + `8` 項國內；`23` 項支援自籌無融資團隊直接申請） | 每日同步（10:00 UTC+8） | [AI 創業扶持](https://mozhenzhen.com/zh-hant/startup) |
-| **[全球官方訂閱各地區價格橫向比較](../../data/official-subscription-prices.md)** | `1,900+` 條官方訂閱地區價格（實際核實 `1,933` 條，涵蓋 `26` 款主流 AI 產品／`163` 個國家及地區，含官網、App Store 與 Google Play 管道） | 每日同步（10:00 UTC+8） | [官方訂閱比價](https://mozhenzhen.com/zh-hant/ai-accounts/official-prices) |
+| **[全球官方訂閱各地區價格橫向比較](../../data/official-subscription-prices.md)** | `1,900+` 條官方訂閱地區價格（實際核實 `1,933` 條，涵蓋 `26` 款主流 AI 產品／`162` 個國家及地區，含官網、App Store 與 Google Play 管道） | 每日同步（10:00 UTC+8） | [官方訂閱比價](https://mozhenzhen.com/zh-hant/ai-accounts/official-prices) |
 | **[中轉站模型驗真方法與公開統計](../../data/verification-methodology.md)** | 說明基於官方基準樣本的多輪獨立取樣口徑、歷史週期宏觀驗真資料與購買前 4 步自我檢查清單 | 定期更新 | [模型驗真](https://mozhenzhen.com/zh-hant/verify) |
 
 ---
@@ -75,7 +77,7 @@
 | 維度 | 為什麼值得先查再買 | 對應資料與互動工具 |
 | --- | --- | --- |
 | **快取換算差距** | Claude Code、Codex、Cursor、Cline 等程式設計助手在長上下文下快取命中率常達 90%–99%；讀取快取按全量計費與按折扣後計費的方案在同價位下實際可用量差距可達十餘倍 | [`data/coding-plans.md`](../../data/coding-plans.md) · [方案比價計算器](https://mozhenzhen.com/zh-hant/plans) |
-| **免費額度去噪** | 每日同步自動剔除已過期活動，區分可呼叫 API 與僅網頁端，並列出全部 `102` 個活躍社群公益站（僅限個人非敏感測試） | [`data/free-ai-quotas.md`](../../data/free-ai-quotas.md) · [每日領羊毛](https://mozhenzhen.com/zh-hant/wool) |
+| **免費額度去噪** | 每日同步自動剔除已過期活動，區分可呼叫 API 與僅網頁端，並列出全部活躍社群公益站（僅限個人非敏感測試） | [`data/free-ai-quotas.md`](../../data/free-ai-quotas.md) · [每日領羊毛](https://mozhenzhen.com/zh-hant/wool) |
 | **創業算力預算** | 區分「支援自籌無融資直接申請」與「需推薦碼／孵化器」條件，方便獨立開發者與早期團隊結合首年現金開銷一起算帳 | [`data/startup-cloud-credits.md`](../../data/startup-cloud-credits.md) · [首年成本算帳器](https://mozhenzhen.com/zh-hant/startup/calculator) |
 | **跨區官價與驗真** | 同款 AI 官方訂閱在不同國家及地區與商店管道間存在明顯價差；使用第三方中轉服務商前，建議結合歷史公開報告並小額實測驗真 | [`data/official-subscription-prices.md`](../../data/official-subscription-prices.md) · [`data/verification-methodology.md`](../../data/verification-methodology.md) |
 

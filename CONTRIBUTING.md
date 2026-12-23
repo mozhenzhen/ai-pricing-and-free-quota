@@ -26,6 +26,7 @@
 ## 本地验证同步脚本
 
 ```bash
+python3 -B -m unittest
 python3 scripts/sync_public_data.py
 ```
 

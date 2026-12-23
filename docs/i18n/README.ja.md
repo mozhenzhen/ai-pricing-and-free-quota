@@ -49,12 +49,14 @@
 
 ## データディレクトリ概要
 
-| データファイル | 対象内容とリアルタイム規模 | 同期頻度 | 公式サイトのインタラクティブページ |
+[毎日更新のデータ表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| データファイル | 集計時点 · 2026-12-23 | 同期頻度 | 公式サイトのインタラクティブページ |
 | --- | --- | --- | --- |
-| **[AIコーディングプラン・Token Plan 比較表](../../data/coding-plans.md)** | 販売中の個人向けプラン `141` 件（`45` 社のベンダーをカバー）。95% のプロンプトキャッシュでコーディングするシナリオに基づき月間利用可能 Token と公式価格の等価倍率を統一換算し、「キャッシュでは節約できない」ケースや夜間割引を明記 | 毎日同期（10:00 UTC+8） | [プラン比較](https://mozhenzhen.com/ja/plans) |
-| **[公式無料 AI 枠・無料リレー一覧](../../data/free-ai-quotas.md)** | 公式無料 AI 枠 `124` 件（毎日更新・月次/学生向け・新規体験クレジット・期間限定キャンペーンを含み、うち `61` 件は無料 API 付き）+ 会員特典 `27` 件 + 稼働中のコミュニティ無料リレー `102` 件 | 毎日同期（10:00 UTC+8） | [毎日の無料特典](https://mozhenzhen.com/ja/wool) · [無料リレー一覧](https://mozhenzhen.com/ja/free-relays) |
+| **[AIコーディングプラン・Token Plan 比較表](../../data/coding-plans.md)** | 販売中の個人向けプラン `143` 件（`46` 社のベンダーをカバー）。95% のプロンプトキャッシュでコーディングするシナリオに基づき月間利用可能 Token と公式価格の等価倍率を統一換算し、「キャッシュでは節約できない」ケースや夜間割引を明記 | 毎日同期（10:00 UTC+8） | [プラン比較](https://mozhenzhen.com/ja/plans) |
+| **[公式無料 AI 枠・無料リレー一覧](../../data/free-ai-quotas.md)** | 公式無料 AI 枠 `124` 件（毎日更新・月次/学生向け・新規体験クレジット・期間限定キャンペーンを含み、うち `61` 件は無料 API 付き）+ 会員特典 `27` 件 + 稼働中のコミュニティ無料リレー `103` 件 | 毎日同期（10:00 UTC+8） | [毎日の無料特典](https://mozhenzhen.com/ja/wool) · [無料リレー一覧](https://mozhenzhen.com/ja/free-relays) |
 | **[AI・クラウド算力の起業支援パッケージ（株式なし）](../../data/startup-cloud-credits.md)** | 公式サイトで実地確認済みの株式なし AI/クラウド算力起業クレジット `30` 件（グローバル/海外向け `22` 件 + 国内向け `8` 件、うち `23` 件は自己資金・資金調達なしのチームも直接申請可能） | 毎日同期（10:00 UTC+8） | [AI起業支援](https://mozhenzhen.com/ja/startup) |
-| **[公式サブスクの地域別価格横断比較](../../data/official-subscription-prices.md)** | 公式サブスクの地域別価格 `1,900+` 件（実地確認済み `1,933` 件、主要 AI 製品 `26` 種 / `163` の国および地域をカバー。公式サイト、App Store、Google Play の各チャネルを含む） | 毎日同期（10:00 UTC+8） | [公式サブスク比較](https://mozhenzhen.com/ja/ai-accounts/official-prices) |
+| **[公式サブスクの地域別価格横断比較](../../data/official-subscription-prices.md)** | 公式サブスクの地域別価格 `1,900+` 件（実地確認済み `1,933` 件、主要 AI 製品 `26` 種 / `162` の国および地域をカバー。公式サイト、App Store、Google Play の各チャネルを含む） | 毎日同期（10:00 UTC+8） | [公式サブスク比較](https://mozhenzhen.com/ja/ai-accounts/official-prices) |
 | **[APIプロバイダー（リレー）のモデル検証手法と公開統計](../../data/verification-methodology.md)** | 公式基準サンプルに基づく複数回の独立サンプリング手法、過去期間のマクロな検証データ、購入前 4 ステップのセルフチェックリストを解説 | 定期更新 | [モデル検証](https://mozhenzhen.com/ja/verify) |
 
 ---
@@ -75,7 +77,7 @@
 | 軸 | 購入前に確認する価値がある理由 | 対応データとインタラクティブツール |
 | --- | --- | --- |
 | **キャッシュ換算の差** | Claude Code、Codex、Cursor、Cline などのコーディングアシスタントは長いコンテキストでキャッシュヒット率がしばしば 90%–99% に達します。キャッシュ読み取りを全量課金するプランと割引後課金のプランでは、同価格帯でも実際に使える量の差が十数倍になることがあります | [`data/coding-plans.md`](../../data/coding-plans.md) · [プラン比較計算ツール](https://mozhenzhen.com/ja/plans) |
-| **無料枠のノイズ除去** | 毎日同期で期限切れキャンペーンを自動排除し、API 呼び出し可能なものと Web のみのものを区別したうえで、稼働中のコミュニティ無料リレー `102` 件をすべて掲載（個人の非機密テストに限定） | [`data/free-ai-quotas.md`](../../data/free-ai-quotas.md) · [毎日の無料特典](https://mozhenzhen.com/ja/wool) |
+| **無料枠のノイズ除去** | 毎日同期で期限切れキャンペーンを自動排除し、API 呼び出し可能なものと Web のみのものを区別したうえで、稼働中のコミュニティ無料リレーをすべて掲載（個人の非機密テストに限定） | [`data/free-ai-quotas.md`](../../data/free-ai-quotas.md) · [毎日の無料特典](https://mozhenzhen.com/ja/wool) |
 | **起業向け算力予算** | 「自己資金・資金調達なしで直接申請可能」と「紹介コード/インキュベーター経由が条件」を区別し、独立開発者やアーリー期のチームが初年度の現金支出と合わせて試算しやすくします | [`data/startup-cloud-credits.md`](../../data/startup-cloud-credits.md) · [初年度コスト試算ツール](https://mozhenzhen.com/ja/startup/calculator) |
 | **地域別公式価格と検証** | 同じ AI の公式サブスクでも国および地域やストアチャネルによって明確な価格差があります。第三者 APIプロバイダーを利用する前に、過去の公開レポートを参照しつつ少額の実測でモデル検証を行うことを推奨します | [`data/official-subscription-prices.md`](../../data/official-subscription-prices.md) · [`data/verification-methodology.md`](../../data/verification-methodology.md) |
 

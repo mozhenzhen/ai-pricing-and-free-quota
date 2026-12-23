@@ -49,12 +49,14 @@
 
 ## 数据目录总览
 
-| 数据文件 | 覆盖内容与实时规模 | 同步频率 | 官网交互页 |
+[每日更新的数据表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 数据文件 | 数据快照 · 2026-12-23 | 同步频率 | 官网交互页 |
 | --- | --- | --- | --- |
-| **[AI 编程套餐与 Token Plan 对比表](data/coding-plans.md)** | `141` 款在售个人套餐（覆盖 `45` 家厂商），按 95% Prompt 缓存写代码场景统一折算月可用 Token 与等值官价倍数，明标「缓存不省钱」与夜间折 | 每日同步（10:00 UTC+8） | [套餐比价](https://mozhenzhen.com/plans) |
-| **[官方免费 AI 额度与公益站清单](data/free-ai-quotas.md)** | `124` 项官方免费 AI 额度（含每日刷新、按月/学生、新人体验金与限时活动，其中 `61` 项含免费 API）+ `27` 项会员加赠 + `102` 个活跃社区公益站 | 每日同步（10:00 UTC+8） | [每日领羊毛](https://mozhenzhen.com/wool) · [公益站列表](https://mozhenzhen.com/free-relays) |
+| **[AI 编程套餐与 Token Plan 对比表](data/coding-plans.md)** | `143` 款在售个人套餐（覆盖 `46` 家厂商），按 95% Prompt 缓存写代码场景统一折算月可用 Token 与等值官价倍数，明标「缓存不省钱」与夜间折 | 每日同步（10:00 UTC+8） | [套餐比价](https://mozhenzhen.com/plans) |
+| **[官方免费 AI 额度与公益站清单](data/free-ai-quotas.md)** | `124` 项官方免费 AI 额度（含每日刷新、按月/学生、新人体验金与限时活动，其中 `61` 项含免费 API）+ `27` 项会员加赠 + `103` 个活跃社区公益站 | 每日同步（10:00 UTC+8） | [每日领羊毛](https://mozhenzhen.com/wool) · [公益站列表](https://mozhenzhen.com/free-relays) |
 | **[AI 与云算力创业扶持包（无股权）](data/startup-cloud-credits.md)** | `30` 项官网实核的无股权 AI/云算力创业额度（`22` 项全球/出海 + `8` 项国内；`23` 项支持自筹无融资团队直申） | 每日同步（10:00 UTC+8） | [AI 创业扶持](https://mozhenzhen.com/startup) |
-| **[全球官方订阅各地区价格横比](data/official-subscription-prices.md)** | `1,900+` 条官方订阅地区价（实核 `1,933` 条，覆盖 `26` 款主流 AI 产品 / `163` 个国家及地区，含官网、App Store 与 Google Play 渠道） | 每日同步（10:00 UTC+8） | [官方订阅比价](https://mozhenzhen.com/ai-accounts/official-prices) |
+| **[全球官方订阅各地区价格横比](data/official-subscription-prices.md)** | `1,900+` 条官方订阅地区价（实核 `1,933` 条，覆盖 `26` 款主流 AI 产品 / `162` 个国家及地区，含官网、App Store 与 Google Play 渠道） | 每日同步（10:00 UTC+8） | [官方订阅比价](https://mozhenzhen.com/ai-accounts/official-prices) |
 | **[中转站模型验真方法与公开统计](data/verification-methodology.md)** | 说明基于官方基准样本的多轮独立采样口径、历史周期宏观验真数据与买前 4 步自查清单 | 定期更新 | [模型验真](https://mozhenzhen.com/verify) |
 
 ---
@@ -75,7 +77,7 @@
 | 维度 | 为什么值得先查再买 | 对应数据与交互工具 |
 | --- | --- | --- |
 | **缓存折算差距** | Claude Code、Codex、Cursor、Cline 等编程助手在长上下文下缓存命中率常达 90%–99%；读缓存按全量扣费与按折后计费的套餐在同价位下实际可用量差距可达十余倍 | [`data/coding-plans.md`](data/coding-plans.md) · [套餐比价计算器](https://mozhenzhen.com/plans) |
-| **免费额度去噪** | 每日同步自动剔除已过期活动，区分可调 API 与仅网页端，并列出全部 `102` 个活跃社区公益站（仅限个人非敏感测试） | [`data/free-ai-quotas.md`](data/free-ai-quotas.md) · [每日领羊毛](https://mozhenzhen.com/wool) |
+| **免费额度去噪** | 每日同步自动剔除已过期活动，区分可调 API 与仅网页端，并列出全部活跃社区公益站（仅限个人非敏感测试） | [`data/free-ai-quotas.md`](data/free-ai-quotas.md) · [每日领羊毛](https://mozhenzhen.com/wool) |
 | **创业算力预算** | 区分「支持自筹无融资直申」与「需推荐码/孵化器」条件，方便独立开发者与早期团队结合首年现金开销一起算账 | [`data/startup-cloud-credits.md`](data/startup-cloud-credits.md) · [首年成本算账器](https://mozhenzhen.com/startup/calculator) |
 | **跨区官价与验真** | 同款 AI 官方订阅在不同国家及地区与商店渠道间存在明显价差；使用第三方中转服务商前，建议结合历史公开报告并小额实测验真 | [`data/official-subscription-prices.md`](data/official-subscription-prices.md) · [`data/verification-methodology.md`](data/verification-methodology.md) |
 

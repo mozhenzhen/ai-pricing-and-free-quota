@@ -1,7 +1,7 @@
 # 国内外大厂 AI 与云算力创业扶持包实核清单（免股权）
 
 > **Verified AI & Cloud Startup Credit Programs (Equity-Free)** — 同步自 [模真真（Mozhenzhen）](https://mozhenzhen.com/startup)  
-> **更新时间 / Updated**: `2026-12-23 12:55 (UTC+8)`  
+> **更新时间 / Updated**: `2026-12-23 21:14 (UTC+8)`  
 > **在架实核扶持包 / Active Programs**: `30` 项（`22` 项全球/出海 + `8` 项国内；`23` 项支持自筹无融资团队直申）  
 > **实时目录与首年成本算账器 / Live Directory & Calculator**: <https://mozhenzhen.com/startup> · <https://mozhenzhen.com/startup/calculator>
 

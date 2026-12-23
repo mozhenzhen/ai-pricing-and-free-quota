@@ -394,7 +394,7 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
 
         min_cny = float(lowest["cny_reference"])
         us_cny = float(us_ref["cny_reference"]) if us_ref else None
-        save_pct = ((us_cny - min_cny) / us_cny * 100.0) if (us_cny and us_cny > min_cny) else 0.0
+        save_pct = ((us_cny - min_cny) / us_cny * 100.0) if us_cny is not None else None
 
         summary_rows.append({
             "prod_code": prod_code,
@@ -411,7 +411,7 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
 
     summary_rows.sort(key=lambda r: (-r["region_count"], r["prod_name"], r["min_cny"]))
     product_count = len({x.get("ai_product_code") for x in items if x.get("ai_product_code")})
-    region_total = len({x.get("region_code") for x in items if x.get("region_code")})
+    region_total = len({x.get("region_code") for x in items if x.get("region_code") and x["region_code"] != "global"})
 
     lines = [
         "# 主流 AI 官方订阅全球各地区价格横比表（按月档位）",
@@ -436,7 +436,15 @@ def build_official_subscriptions_md(subs_data: dict[str, Any], now_str: str) -> 
             u_str = f"{fmt_cny(r['us_cny'])} ({esc(u.get('region_code'))} · {esc(u_orig)} · {esc(u.get('price_channel'))})"
         else:
             u_str = "—"
-        diff_str = f"-{r['save_pct']:.0f}%" if r["save_pct"] >= 1.0 else "同价"
+        savings = r["save_pct"]
+        if savings is None:
+            diff_str = "—"
+        elif savings == 0:
+            diff_str = "同价"
+        elif savings < 0.1:
+            diff_str = "<0.1%"
+        else:
+            diff_str = "-" + f"{savings:.1f}".removesuffix(".0") + "%"
         detail_url = f"{BASE_URL}/ai-accounts/official-prices/{r['prod_code']}/{r['plan_code']}"
         md_url = f"{detail_url}.md"
         lines.append(
