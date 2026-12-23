@@ -1,7 +1,7 @@
 # 官方免费 AI 额度与社区公益站实核清单
 
 > **Verified Official Free AI Quotas & Community Free Relays** — 同步自 [模真真（Mozhenzhen）](https://mozhenzhen.com/wool)  
-> **更新时间 / Updated**: `2026-12-23 20:03 (UTC+8)`  
+> **更新时间 / Updated**: `2026-12-23 21:16 (UTC+8)`  
 > **在架有效官方免费额度 / Active Official Offers**: `124` 项（其中 `61` 项支持免费 API）+ `27` 项付费会员加赠福利  
 > **活跃社区公益站 / Active Community Relays**: `103` 家（下方全量列出）  
 > **实时图文指引页 / Live Tracker**: <https://mozhenzhen.com/wool> · <https://mozhenzhen.com/free-relays>
