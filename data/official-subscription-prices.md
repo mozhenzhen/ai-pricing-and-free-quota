@@ -1,8 +1,8 @@
 # 主流 AI 官方订阅全球各地区价格横比表（按月档位）
 
 > **Global Official AI Subscription Regional Price Benchmark (Monthly Tiers)** — 同步自 [模真真（Mozhenzhen）](https://mozhenzhen.com/ai-accounts/official-prices)  
-> **更新时间 / Updated**: `2026-12-26 16:17 (UTC+8)`  
-> **覆盖范围 / Coverage**: `1936` 条实核官方地区报价，覆盖 `26` 款产品 / `162` 个国家及地区、汇总 `62` 档多地区月付方案（官网、App Store 与 Google Play 渠道）  
+> **更新时间 / Updated**: `2026-12-27 16:22 (UTC+8)`  
+> **覆盖范围 / Coverage**: `1938` 条实核官方地区报价，覆盖 `26` 款产品 / `162` 个国家及地区、汇总 `62` 档多地区月付方案（官网、App Store 与 Google Play 渠道）  
 > **全球官方订阅实时比价页 / Live Explorer**: <https://mozhenzhen.com/ai-accounts/official-prices>
 
 > **说明 / Note**: 地区官价受官方商店分区、本地支付方式与当地税费规则影响；订阅前请核对网页端与 App Store / Google Play 渠道差价及官方条款。
@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- |
 | **Gemini** · Google AI Pro | 202 | **¥80.2** (BO · BOB 139.99 · web) | ¥134 (US · $19.99 · web) | -40% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-pro) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-pro.md) |
 | **Gemini** · Google AI Plus | 186 | **¥20** (BO · BOB 34.99 · web) | ¥33.4 (US · $4.99 · web) | -40% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-plus) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-plus.md) |
-| **Gemini** · Google AI Ultra 20x | 174 | **¥802** (BO · BOB 1,399.99 · web) | ¥1,338 (US · $199.99 · web) | -40.1% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-ultra) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-ultra.md) |
+| **Gemini** · Google AI Ultra 20x | 175 | **¥802** (BO · BOB 1,399.99 · web) | ¥1,338 (US · $199.99 · web) | -40.1% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-ultra) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-ultra.md) |
 | **Gemini** · Google AI Ultra 5x | 149 | **¥434** (BD · BDT 8,100 · web) | ¥669 (US · $99.99 · web) | -35.2% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-ultra-5x) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/gemini/ai-ultra-5x.md) |
 | **Claude** · Claude Pro | 67 | **¥119** (PK · PKR 4,900 · app_store) | ¥134 (global · $20 · web) | -11.4% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/claude/pro) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/claude/pro.md) |
 | **Claude** · Claude Max 5x | 48 | **¥669** (global · $100 · web) | ¥669 (global · $100 · web) | 同价 | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/claude/max-5x) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/claude/max-5x.md) |
@@ -39,11 +39,11 @@
 | **HeyGen** · HeyGen Creator | 19 | **¥130** (TR · TRY 999.99 · app_store) | ¥194 (US · $29 · app_store) | -33.2% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/heygen/creator) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/heygen/creator.md) |
 | **Kimi** · Kimi Plus | 19 | **¥99** (CN · ¥99 · web) | ¥127 (US · $19 · app_store) | -22.1% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/kimi/plus) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/kimi/plus.md) |
 | **Kimi** · Kimi Pro | 19 | **¥199** (CN · ¥199 · web) | ¥261 (US · $39 · app_store) | -23.7% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/kimi/pro) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/kimi/pro.md) |
+| **Kimi** · Kimi Max | 19 | **¥601** (CA · CAD 129 · app_store) | ¥662 (US · $99 · app_store) | -9.2% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/kimi/max) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/kimi/max.md) |
 | **Lovable** · Lovable Pro | 19 | **¥233** (CA · CAD 49.99 · app_store) | ¥267 (US · $39.99 · app_store) | -12.9% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/lovable/pro) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/lovable/pro.md) |
 | **Lovable** · Lovable Business | 19 | **¥466** (CA · CAD 99.99 · app_store) | ¥535 (US · $79.99 · app_store) | -12.9% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/lovable/business) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/lovable/business.md) |
 | **Replit** · Replit Core | 19 | **¥117** (CA · CAD 25 · app_store) | ¥134 (US · $20 · app_store) | -12.9% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/replit/core) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/replit/core.md) |
 | **invideo AI** · invideo AI Plus | 19 | **¥104** (TR · TRY 799.99 · app_store) | ¥201 (US · $30 · app_store) | -48.4% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/invideo/plus) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/invideo/plus.md) |
-| **Kimi** · Kimi Max | 18 | **¥601** (CA · CAD 129 · app_store) | ¥662 (US · $99 · app_store) | -9.2% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/kimi/max) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/kimi/max.md) |
 | **RunwayML** · RunwayML Standard | 18 | **¥93.2** (CA · CAD 19.99 · app_store) | ¥100 (US · $14.99 · app_store) | -7.1% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/runwayml/standard) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/runwayml/standard.md) |
 | **Character.AI** · Character.AI c.ai+ | 17 | **¥23.5** (NG · NGN 4,900 · app_store) | ¥66.8 (US · $9.99 · app_store) | -64.8% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/character-ai/c-ai-plus) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/character-ai/c-ai-plus.md) |
 | **Kling AI** · Kling AI Standard | 17 | **¥58.3** (TR · TRY 449.99 · app_store) | ¥66.9 (US · $10 · app_store) | -12.9% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/kling-ai/standard) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/kling-ai/standard.md) |

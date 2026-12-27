@@ -1,7 +1,7 @@
 # 主流 AI 编程套餐与 Token Plan 横向对比表（95% 缓存场景）
 
 > **AI Coding Plans & Token Plans Benchmark (95% Cache Scenario)** — 同步自 [模真真（Mozhenzhen）](https://mozhenzhen.com/plans)  
-> **更新时间 / Updated**: `2026-12-26 13:45 (UTC+8)` · **参考汇率 / FX**: `1 USD = 6.6886 CNY`  
+> **更新时间 / Updated**: `2026-12-27 05:15 (UTC+8)` · **参考汇率 / FX**: `1 USD = 6.6886 CNY`  
 > **交互比价页 / Live Calculator**: <https://mozhenzhen.com/plans>  
 > **计算前提 / Scenario**: 按典型 Agent 编程场景测算（**95% Prompt 缓存命中**、4.5% 新输入、0.5% 输出）。标注 `缓存不省钱` 的套餐读缓存仍按全量扣减额度，在长上下文编程任务中实际可用量会大幅缩水。
 > 
