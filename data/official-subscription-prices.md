@@ -1,8 +1,8 @@
 # 主流 AI 官方订阅全球各地区价格横比表（按月档位）
 
 > **Global Official AI Subscription Regional Price Benchmark (Monthly Tiers)** — 同步自 [模真真（Mozhenzhen）](https://mozhenzhen.com/ai-accounts/official-prices)  
-> **更新时间 / Updated**: `2026-12-29 17:12 (UTC+8)`  
-> **覆盖范围 / Coverage**: `1938` 条实核官方地区报价，覆盖 `26` 款产品 / `162` 个国家及地区、汇总 `62` 档多地区月付方案（官网、App Store 与 Google Play 渠道）  
+> **更新时间 / Updated**: `2026-12-30 17:03 (UTC+8)`  
+> **覆盖范围 / Coverage**: `1935` 条实核官方地区报价，覆盖 `26` 款产品 / `162` 个国家及地区、汇总 `62` 档多地区月付方案（官网、App Store 与 Google Play 渠道）  
 > **全球官方订阅实时比价页 / Live Explorer**: <https://mozhenzhen.com/ai-accounts/official-prices>
 
 > **说明 / Note**: 地区官价受官方商店分区、本地支付方式与当地税费规则影响；订阅前请核对网页端与 App Store / Google Play 渠道差价及官方条款。
@@ -22,7 +22,7 @@
 | **Grok** · Grok SuperGrok Heavy | 46 | **¥1,559** (PH · PHP 14,990 · app_store) | ¥2,007 (US · $300 · app_store) | -22.4% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/grok/supergrok-heavy) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/grok/supergrok-heavy.md) |
 | **Grok** · Grok SuperGrok Plus | 45 | **¥601** (CA · CAD 129 · app_store) | ¥669 (US · $100 · app_store) | -10.1% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/grok/supergrok-plus) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/grok/supergrok-plus.md) |
 | **Grok** · Grok SuperGrok Lite | 44 | **¥61.2** (ID · IDR 169,000 · app_store) | ¥66.9 (US · $10 · app_store) | -8.5% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/grok/supergrok-lite) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/grok/supergrok-lite.md) |
-| **ChatGPT** · ChatGPT Pro 500 | 41 | **¥3,070** (BR · BRL 2,599.9 · app_store) | ¥3,346 (global · $500 · web) | -8.2% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/chatgpt/pro-500) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/chatgpt/pro-500.md) |
+| **ChatGPT** · ChatGPT Pro 500 | 38 | **¥3,070** (BR · BRL 2,599.9 · app_store) | ¥3,346 (global · $500 · web) | -8.2% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/chatgpt/pro-500) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/chatgpt/pro-500.md) |
 | **ChatGPT** · ChatGPT Plus | 22 | **¥104** (PH · PHP 999 · app_store) | ¥134 (global · $20 · web) | -22.4% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/chatgpt/plus) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/chatgpt/plus.md) |
 | **Base44** · Base44 Starter | 19 | **¥117** (CA · CAD 24.99 · app_store) | ¥134 (US · $19.99 · app_store) | -12.9% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/base44/starter) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/base44/starter.md) |
 | **Base44** · Base44 Builder | 19 | **¥310** (CH · CHF 40 · app_store) | ¥335 (US · $49.99 · app_store) | -7.5% | [全地区](https://mozhenzhen.com/ai-accounts/official-prices/base44/builder) · [.md](https://mozhenzhen.com/ai-accounts/official-prices/base44/builder.md) |
